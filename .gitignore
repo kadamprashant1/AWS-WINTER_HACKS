@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+cdk.out/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+dataset/.work/
+dataset/raw-textract/
+replay/real/
+*.md
+dataset/

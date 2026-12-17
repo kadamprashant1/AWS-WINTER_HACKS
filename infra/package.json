@@ -1,0 +1,23 @@
+{
+  "name": "@contractleak/infra",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "synth": "cdk synth",
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@contractleak/core": "*",
+    "aws-cdk-lib": "^2.170.0",
+    "constructs": "^10.4.2",
+    "source-map-support": "^0.5.21"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "aws-cdk": "^2.170.0",
+    "esbuild": "^0.24.2",
+    "tsx": "^4.19.2"
+  }
+}

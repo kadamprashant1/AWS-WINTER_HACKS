@@ -1,0 +1,32 @@
+{
+  "name": "contractleak",
+  "private": true,
+  "version": "0.1.0",
+  "description": "ContractLeak — AI-assisted contract and invoice auditing (AWS hackathon MVP)",
+  "workspaces": [
+    "core",
+    "eval",
+    "lambdas",
+    "infra",
+    "scripts",
+    "web"
+  ],
+  "scripts": {
+    "test": "npm run test --workspace @contractleak/core",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "eval": "npm run eval --workspace @contractleak/eval",
+    "replay": "npm run replay --workspace @contractleak/scripts",
+    "dataset": "py -3.13 dataset/generate.py",
+    "verify": "npm run test && npm run eval && npm run typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

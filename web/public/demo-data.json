@@ -1,0 +1,5321 @@
+{
+  "generated_at": "2026-12-17T12:08:12.663Z",
+  "source": "Deterministic replay built by scripts/replay.ts from dataset/ground_truth + @contractleak/core (synthetic). For staged demos this must be replaced with stored real pipeline outputs.",
+  "organization": {
+    "organization_id": "org_acme",
+    "name": "Acme Technologies Pvt Ltd"
+  },
+  "as_of": "2026-12-17",
+  "vendors": [
+    {
+      "vendor_id": "v_abc",
+      "display_name": "ABC Cloud Services Pvt Ltd",
+      "aliases": [
+        "ABC Cloud",
+        "ABC Cloud Services"
+      ],
+      "address": "12th Main, Indiranagar, Bengaluru 560038",
+      "gstin": "29AABCA1234F1Z5"
+    },
+    {
+      "vendor_id": "v_officepro",
+      "display_name": "OfficePro Solutions Private Limited",
+      "aliases": [
+        "OfficePro",
+        "OfficePro Solutions"
+      ],
+      "address": "45 MG Road, Bengaluru 560001",
+      "gstin": "29AABCO5678G1Z2"
+    },
+    {
+      "vendor_id": "v_marketinghub",
+      "display_name": "MarketingHub Technologies LLP",
+      "aliases": [
+        "MarketingHub"
+      ],
+      "address": "88 Residency Road, Bengaluru 560025",
+      "gstin": "29AAFCM9012H1Z8"
+    },
+    {
+      "vendor_id": "v_securenet",
+      "display_name": "SecureNet Internet Services Pvt Ltd",
+      "aliases": [
+        "SecureNet",
+        "SecureNet Internet"
+      ],
+      "address": "7 Cunningham Road, Bengaluru 560052",
+      "gstin": "29AABCS3456J1Z1"
+    },
+    {
+      "vendor_id": "v_maintenanceplus",
+      "display_name": "MaintenancePlus Facility Services Pvt Ltd",
+      "aliases": [
+        "MaintenancePlus"
+      ],
+      "address": "23 Whitefield Main Road, Bengaluru 560066",
+      "gstin": "29AABCM7890K1Z4"
+    },
+    {
+      "vendor_id": "v_greenleaf",
+      "display_name": "GreenLeaf Stationery LLP",
+      "aliases": [
+        "GreenLeaf",
+        "GreenLeaf Stationery"
+      ],
+      "address": "19 Church Street, Bengaluru 560001",
+      "gstin": "29AAFFG2345L1Z9"
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "doc_ct_abc_001",
+      "document_type": "contract",
+      "filename": "doc_ct_abc_001.pdf",
+      "vendor_id": "v_abc",
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "entity_id": "ct_abc_001",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S1",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_ct_off_004",
+      "document_type": "contract",
+      "filename": "doc_ct_off_004.pdf",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "entity_id": "ct_off_004",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S4/clean-monthly",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_ct_mkt_002",
+      "document_type": "contract",
+      "filename": "doc_ct_mkt_002.pdf",
+      "vendor_id": "v_marketinghub",
+      "vendor_name": "MarketingHub Technologies LLP",
+      "entity_id": "ct_mkt_002",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S2",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_ct_mnt_003",
+      "document_type": "contract",
+      "filename": "doc_ct_mnt_003.pdf",
+      "vendor_id": "v_maintenanceplus",
+      "vendor_name": "MaintenancePlus Facility Services Pvt Ltd",
+      "entity_id": "ct_mnt_003",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S3",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_ct_sec_005",
+      "document_type": "contract",
+      "filename": "doc_ct_sec_005.pdf",
+      "vendor_id": "v_securenet",
+      "vendor_name": "SecureNet Internet Services Pvt Ltd",
+      "entity_id": "ct_sec_005",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S5",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_ct_amb_006",
+      "document_type": "contract",
+      "filename": "doc_ct_amb_006.pdf",
+      "vendor_id": "v_securenet",
+      "vendor_name": "SecureNet Internet Services Pvt Ltd",
+      "entity_id": "ct_amb_006",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "ambiguous_notice_clause",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_ct_grn_007",
+      "document_type": "contract",
+      "filename": "doc_ct_grn_007.pdf",
+      "vendor_id": "v_greenleaf",
+      "vendor_name": "GreenLeaf Stationery LLP",
+      "entity_id": "ct_grn_007",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S6/clean-control",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_ct_grn_008",
+      "document_type": "contract",
+      "filename": "doc_ct_grn_008.pdf",
+      "vendor_id": "v_greenleaf",
+      "vendor_name": "GreenLeaf Stationery LLP",
+      "entity_id": "ct_grn_008",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S6/clean-control",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_inv_abc_2604",
+      "document_type": "invoice",
+      "filename": "doc_inv_abc_2604.pdf",
+      "vendor_id": "v_abc",
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "entity_id": "inv_abc_2604",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S1",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_inv_abc_2605",
+      "document_type": "invoice",
+      "filename": "doc_inv_abc_2605.pdf",
+      "vendor_id": "v_abc",
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "entity_id": "inv_abc_2605",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S1",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_inv_abc_2606",
+      "document_type": "invoice",
+      "filename": "doc_inv_abc_2606.pdf",
+      "vendor_id": "v_abc",
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "entity_id": "inv_abc_2606",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S1",
+      "hard_case": "different_layout"
+    },
+    {
+      "document_id": "doc_inv_abc_usd_2607",
+      "document_type": "invoice",
+      "filename": "doc_inv_abc_usd_2607.pdf",
+      "vendor_id": "v_abc",
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "entity_id": "inv_abc_usd_2607",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "hard-usd-invoice",
+      "hard_case": "usd_currency_not_comparable"
+    },
+    {
+      "document_id": "doc_inv_office_1001a",
+      "document_type": "invoice",
+      "filename": "doc_inv_office_1001a.pdf",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "entity_id": "inv_office_1001a",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S4",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_inv_office_1001b",
+      "document_type": "invoice",
+      "filename": "doc_inv_office_1001b.pdf",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "entity_id": "inv_office_1001b",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S4",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_inv_office_1002",
+      "document_type": "invoice",
+      "filename": "doc_inv_office_1002.pdf",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "entity_id": "inv_office_1002",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "clean-monthly",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_inv_office_1003",
+      "document_type": "invoice",
+      "filename": "doc_inv_office_1003.pdf",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "entity_id": "inv_office_1003",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "clean-monthly",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_inv_office_1004",
+      "document_type": "invoice",
+      "filename": "doc_inv_office_1004.pdf",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "entity_id": "inv_office_1004",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "clean-monthly",
+      "hard_case": "scanned_low_quality"
+    },
+    {
+      "document_id": "doc_inv_office_1005",
+      "document_type": "invoice",
+      "filename": "doc_inv_office_1005.pdf",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "entity_id": "inv_office_1005",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "clean-monthly",
+      "hard_case": "different_layout"
+    },
+    {
+      "document_id": "doc_inv_office_1006",
+      "document_type": "invoice",
+      "filename": "doc_inv_office_1006.pdf",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "entity_id": "inv_office_1006",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "clean-monthly",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_inv_mh_2002_sub",
+      "document_type": "invoice",
+      "filename": "doc_inv_mh_2002_sub.pdf",
+      "vendor_id": "v_marketinghub",
+      "vendor_name": "MarketingHub Technologies LLP",
+      "entity_id": "inv_mh_2002",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "clean-subscription",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_inv_mh_2001_usage",
+      "document_type": "invoice",
+      "filename": "doc_inv_mh_2001_usage.pdf",
+      "vendor_id": "v_marketinghub",
+      "vendor_name": "MarketingHub Technologies LLP",
+      "entity_id": "inv_mh_2001",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S7",
+      "hard_case": "usage_based_not_comparable"
+    },
+    {
+      "document_id": "doc_inv_mnt_2601",
+      "document_type": "invoice",
+      "filename": "doc_inv_mnt_2601.pdf",
+      "vendor_id": "v_maintenanceplus",
+      "vendor_name": "MaintenancePlus Facility Services Pvt Ltd",
+      "entity_id": "inv_mnt_2601",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S3-year1-clean",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_inv_gl_3001",
+      "document_type": "invoice",
+      "filename": "doc_inv_gl_3001.pdf",
+      "vendor_id": "v_greenleaf",
+      "vendor_name": "GreenLeaf Stationery LLP",
+      "entity_id": "inv_gl_3001",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S6/clean-control",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_inv_gl_3002",
+      "document_type": "invoice",
+      "filename": "doc_inv_gl_3002.pdf",
+      "vendor_id": "v_greenleaf",
+      "vendor_name": "GreenLeaf Stationery LLP",
+      "entity_id": "inv_gl_3002",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": true,
+      "page_count": 1,
+      "scenario": "S6/clean-control",
+      "hard_case": "prompt_injection"
+    },
+    {
+      "document_id": "doc_rn_mkt_001",
+      "document_type": "renewal_notice",
+      "filename": "doc_rn_mkt_001.pdf",
+      "vendor_id": "v_marketinghub",
+      "vendor_name": "MarketingHub Technologies LLP",
+      "entity_id": "rn_mkt_001",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": false,
+      "page_count": 1,
+      "scenario": "S2",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_rn_mnt_001",
+      "document_type": "renewal_notice",
+      "filename": "doc_rn_mnt_001.pdf",
+      "vendor_id": "v_maintenanceplus",
+      "vendor_name": "MaintenancePlus Facility Services Pvt Ltd",
+      "entity_id": "rn_mnt_001",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": false,
+      "page_count": 1,
+      "scenario": "S3",
+      "hard_case": null
+    },
+    {
+      "document_id": "doc_rn_grn_001",
+      "document_type": "renewal_notice",
+      "filename": "doc_rn_grn_001.pdf",
+      "vendor_id": "v_greenleaf",
+      "vendor_name": "GreenLeaf Stationery LLP",
+      "entity_id": "rn_grn_001",
+      "processing_status": "Needs review",
+      "review_status": "Needs review",
+      "critical_fields_confirmed": false,
+      "page_count": 1,
+      "scenario": "S6/clean-escalation",
+      "hard_case": null
+    }
+  ],
+  "contracts": [
+    {
+      "contract_id": "ct_abc_001",
+      "vendor_id": "v_abc",
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "contract_reference": "CT-ABC-001",
+      "effective_date": "2026-04-01",
+      "expiration_date": "2027-03-31",
+      "auto_renewal": false,
+      "notice_period": {
+        "value": 30,
+        "unit": "days",
+        "day_type": "calendar",
+        "reference_point": "expiry",
+        "ambiguous": false,
+        "method": "written notice"
+      },
+      "notice_method": "written notice",
+      "decision": "undecided",
+      "critical_fields_confirmed": true,
+      "renewal_value_minor": 12000000,
+      "charge_components": [
+        {
+          "component_id": "comp_abc_hosting",
+          "name": "Cloud hosting and managed services",
+          "type": "recurring",
+          "amount_minor": 1000000,
+          "currency": "INR",
+          "frequency": "monthly",
+          "tax_treatment": "exclusive"
+        }
+      ],
+      "escalation": null,
+      "termination": {
+        "termination_for_convenience": true,
+        "lock_in_months": 0,
+        "early_termination_fee_text": null,
+        "earliest_exit_date": null,
+        "minimum_commitment_text": null
+      }
+    },
+    {
+      "contract_id": "ct_off_004",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "contract_reference": "CT-OFF-004",
+      "effective_date": "2026-04-01",
+      "expiration_date": "2027-03-31",
+      "auto_renewal": false,
+      "notice_period": {
+        "value": 30,
+        "unit": "days",
+        "day_type": "calendar",
+        "reference_point": "expiry",
+        "ambiguous": false,
+        "method": "written notice"
+      },
+      "notice_method": "written notice",
+      "decision": "undecided",
+      "critical_fields_confirmed": true,
+      "renewal_value_minor": 9600000,
+      "charge_components": [
+        {
+          "component_id": "comp_off_retainer",
+          "name": "Business process outsourcing retainer",
+          "type": "recurring",
+          "amount_minor": 9600000,
+          "currency": "INR",
+          "frequency": "annual",
+          "tax_treatment": "exclusive"
+        }
+      ],
+      "escalation": null,
+      "termination": {
+        "termination_for_convenience": true,
+        "lock_in_months": 0,
+        "early_termination_fee_text": null,
+        "earliest_exit_date": null,
+        "minimum_commitment_text": null
+      }
+    },
+    {
+      "contract_id": "ct_mkt_002",
+      "vendor_id": "v_marketinghub",
+      "vendor_name": "MarketingHub Technologies LLP",
+      "contract_reference": "CT-MKT-002",
+      "effective_date": "2026-02-01",
+      "expiration_date": "2027-01-31",
+      "auto_renewal": true,
+      "notice_period": {
+        "value": 30,
+        "unit": "days",
+        "day_type": "calendar",
+        "reference_point": "expiry",
+        "ambiguous": false,
+        "method": "written notice"
+      },
+      "notice_method": "written notice",
+      "decision": "undecided",
+      "critical_fields_confirmed": true,
+      "renewal_value_minor": 5000000,
+      "charge_components": [
+        {
+          "component_id": "comp_mkt_platform",
+          "name": "Platform subscription",
+          "type": "recurring",
+          "amount_minor": 5000000,
+          "currency": "INR",
+          "frequency": "annual",
+          "tax_treatment": "exclusive"
+        },
+        {
+          "component_id": "comp_mkt_overage",
+          "name": "Event overage",
+          "type": "usage-based",
+          "amount_minor": null,
+          "currency": "INR",
+          "frequency": "usage-based",
+          "tax_treatment": "exclusive"
+        }
+      ],
+      "escalation": null,
+      "termination": {
+        "termination_for_convenience": true,
+        "lock_in_months": 0,
+        "early_termination_fee_text": null,
+        "earliest_exit_date": null,
+        "minimum_commitment_text": null
+      }
+    },
+    {
+      "contract_id": "ct_mnt_003",
+      "vendor_id": "v_maintenanceplus",
+      "vendor_name": "MaintenancePlus Facility Services Pvt Ltd",
+      "contract_reference": "CT-MNT-003",
+      "effective_date": "2026-04-01",
+      "expiration_date": "2027-03-31",
+      "auto_renewal": true,
+      "notice_period": {
+        "value": 60,
+        "unit": "days",
+        "day_type": "calendar",
+        "reference_point": "expiry",
+        "ambiguous": false,
+        "method": "written notice"
+      },
+      "notice_method": "written notice",
+      "decision": "undecided",
+      "critical_fields_confirmed": true,
+      "renewal_value_minor": 10000000,
+      "charge_components": [
+        {
+          "component_id": "comp_mnt_retainer",
+          "name": "Annual maintenance retainer",
+          "type": "recurring",
+          "amount_minor": 10000000,
+          "currency": "INR",
+          "frequency": "annual",
+          "tax_treatment": "exclusive"
+        }
+      ],
+      "escalation": {
+        "type": "fixed_percent",
+        "rate_percent": "12",
+        "frequency": "annual",
+        "compounding": true,
+        "cap_percent": null,
+        "floor_percent": null,
+        "trigger": "on each renewal"
+      },
+      "termination": {
+        "termination_for_convenience": true,
+        "lock_in_months": 0,
+        "early_termination_fee_text": null,
+        "earliest_exit_date": null,
+        "minimum_commitment_text": null
+      }
+    },
+    {
+      "contract_id": "ct_sec_005",
+      "vendor_id": "v_securenet",
+      "vendor_name": "SecureNet Internet Services Pvt Ltd",
+      "contract_reference": "CT-SEC-005",
+      "effective_date": "2026-01-01",
+      "expiration_date": "2028-12-31",
+      "auto_renewal": false,
+      "notice_period": {
+        "value": 60,
+        "unit": "days",
+        "day_type": "calendar",
+        "reference_point": "expiry",
+        "ambiguous": false,
+        "method": "written notice"
+      },
+      "notice_method": "written notice",
+      "decision": "undecided",
+      "critical_fields_confirmed": true,
+      "renewal_value_minor": 30000000,
+      "charge_components": [
+        {
+          "component_id": "comp_sec_line",
+          "name": "Dedicated internet leased line",
+          "type": "recurring",
+          "amount_minor": 2500000,
+          "currency": "INR",
+          "frequency": "monthly",
+          "tax_treatment": "exclusive"
+        }
+      ],
+      "escalation": null,
+      "termination": {
+        "termination_for_convenience": true,
+        "lock_in_months": 12,
+        "early_termination_fee_text": "50% of the remaining contract value plus outstanding dues",
+        "earliest_exit_date": null,
+        "minimum_commitment_text": "minimum contract value of 12 months"
+      }
+    },
+    {
+      "contract_id": "ct_amb_006",
+      "vendor_id": "v_securenet",
+      "vendor_name": "SecureNet Internet Services Pvt Ltd",
+      "contract_reference": "CT-AMB-006",
+      "effective_date": "2026-10-01",
+      "expiration_date": "2027-09-30",
+      "auto_renewal": true,
+      "notice_period": null,
+      "notice_method": "written notice",
+      "decision": "undecided",
+      "critical_fields_confirmed": true,
+      "renewal_value_minor": 9600000,
+      "charge_components": [
+        {
+          "component_id": "comp_amb_fw",
+          "name": "Managed firewall add-on",
+          "type": "recurring",
+          "amount_minor": 800000,
+          "currency": "INR",
+          "frequency": "monthly",
+          "tax_treatment": "exclusive"
+        }
+      ],
+      "escalation": null,
+      "termination": {
+        "termination_for_convenience": true,
+        "lock_in_months": 0,
+        "early_termination_fee_text": null,
+        "earliest_exit_date": null,
+        "minimum_commitment_text": null
+      }
+    },
+    {
+      "contract_id": "ct_grn_007",
+      "vendor_id": "v_greenleaf",
+      "vendor_name": "GreenLeaf Stationery LLP",
+      "contract_reference": "CT-GRN-007",
+      "effective_date": "2026-04-01",
+      "expiration_date": "2027-03-31",
+      "auto_renewal": false,
+      "notice_period": {
+        "value": 30,
+        "unit": "days",
+        "day_type": "calendar",
+        "reference_point": "expiry",
+        "ambiguous": false,
+        "method": "written notice"
+      },
+      "notice_method": "written notice",
+      "decision": "undecided",
+      "critical_fields_confirmed": true,
+      "renewal_value_minor": 2832000,
+      "charge_components": [
+        {
+          "component_id": "comp_grn_supplies",
+          "name": "Office supplies and stationery",
+          "type": "recurring",
+          "amount_minor": 236000,
+          "currency": "INR",
+          "frequency": "monthly",
+          "tax_treatment": "inclusive"
+        }
+      ],
+      "escalation": null,
+      "termination": {
+        "termination_for_convenience": true,
+        "lock_in_months": 0,
+        "early_termination_fee_text": null,
+        "earliest_exit_date": null,
+        "minimum_commitment_text": null
+      }
+    },
+    {
+      "contract_id": "ct_grn_008",
+      "vendor_id": "v_greenleaf",
+      "vendor_name": "GreenLeaf Stationery LLP",
+      "contract_reference": "CT-GRN-008",
+      "effective_date": "2026-06-01",
+      "expiration_date": "2027-05-31",
+      "auto_renewal": false,
+      "notice_period": {
+        "value": 30,
+        "unit": "days",
+        "day_type": "calendar",
+        "reference_point": "expiry",
+        "ambiguous": false,
+        "method": "written notice"
+      },
+      "notice_method": "written notice",
+      "decision": "undecided",
+      "critical_fields_confirmed": true,
+      "renewal_value_minor": 2400000,
+      "charge_components": [
+        {
+          "component_id": "comp_grn_annual",
+          "name": "Annual stationery supply plan",
+          "type": "recurring",
+          "amount_minor": 2400000,
+          "currency": "INR",
+          "frequency": "annual",
+          "tax_treatment": "exclusive"
+        }
+      ],
+      "escalation": {
+        "type": "fixed_percent",
+        "rate_percent": "5",
+        "frequency": "annual",
+        "compounding": true,
+        "cap_percent": null,
+        "floor_percent": null,
+        "trigger": "on each renewal"
+      },
+      "termination": null
+    }
+  ],
+  "invoices": [
+    {
+      "invoice_id": "inv_abc_2604",
+      "vendor_id": "v_abc",
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "invoice_number": "INV-ABC-2604",
+      "invoice_date": "2026-04-30",
+      "period_start": "2026-04-01",
+      "period_end": "2026-04-30",
+      "currency": "INR",
+      "subtotal_minor": 1400000,
+      "tax_minor": 252000,
+      "total_minor": 1652000,
+      "contract_id": "ct_abc_001",
+      "payment_status": "paid"
+    },
+    {
+      "invoice_id": "inv_abc_2605",
+      "vendor_id": "v_abc",
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "invoice_number": "INV-ABC-2605",
+      "invoice_date": "2026-05-31",
+      "period_start": "2026-05-01",
+      "period_end": "2026-05-31",
+      "currency": "INR",
+      "subtotal_minor": 1400000,
+      "tax_minor": 252000,
+      "total_minor": 1652000,
+      "contract_id": "ct_abc_001",
+      "payment_status": "paid"
+    },
+    {
+      "invoice_id": "inv_abc_2606",
+      "vendor_id": "v_abc",
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "invoice_number": "INV-ABC-2606",
+      "invoice_date": "2026-06-30",
+      "period_start": "2026-06-01",
+      "period_end": "2026-06-30",
+      "currency": "INR",
+      "subtotal_minor": 1400000,
+      "tax_minor": 252000,
+      "total_minor": 1652000,
+      "contract_id": "ct_abc_001",
+      "payment_status": "paid"
+    },
+    {
+      "invoice_id": "inv_abc_usd_2607",
+      "vendor_id": "v_abc",
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "invoice_number": "INV-ABC-2607",
+      "invoice_date": "2026-07-31",
+      "period_start": "2026-07-01",
+      "period_end": "2026-07-31",
+      "currency": "USD",
+      "subtotal_minor": 15000,
+      "tax_minor": 0,
+      "total_minor": 15000,
+      "contract_id": "ct_abc_001",
+      "payment_status": "unpaid"
+    },
+    {
+      "invoice_id": "inv_office_1001a",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "invoice_number": "INV-1001",
+      "invoice_date": "2026-04-30",
+      "period_start": "2026-04-01",
+      "period_end": "2026-04-30",
+      "currency": "INR",
+      "subtotal_minor": 800000,
+      "tax_minor": 144000,
+      "total_minor": 944000,
+      "contract_id": "ct_off_004",
+      "payment_status": "paid"
+    },
+    {
+      "invoice_id": "inv_office_1001b",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "invoice_number": "INV-1001",
+      "invoice_date": "2026-04-30",
+      "period_start": "2026-04-01",
+      "period_end": "2026-04-30",
+      "currency": "INR",
+      "subtotal_minor": 800000,
+      "tax_minor": 144000,
+      "total_minor": 944000,
+      "contract_id": "ct_off_004",
+      "payment_status": "paid"
+    },
+    {
+      "invoice_id": "inv_office_1002",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "invoice_number": "INV-1002",
+      "invoice_date": "2026-05-31",
+      "period_start": "2026-05-01",
+      "period_end": "2026-05-31",
+      "currency": "INR",
+      "subtotal_minor": 800000,
+      "tax_minor": 144000,
+      "total_minor": 944000,
+      "contract_id": "ct_off_004",
+      "payment_status": "paid"
+    },
+    {
+      "invoice_id": "inv_office_1003",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "invoice_number": "INV-1003",
+      "invoice_date": "2026-06-30",
+      "period_start": "2026-06-01",
+      "period_end": "2026-06-30",
+      "currency": "INR",
+      "subtotal_minor": 800000,
+      "tax_minor": 144000,
+      "total_minor": 944000,
+      "contract_id": "ct_off_004",
+      "payment_status": "paid"
+    },
+    {
+      "invoice_id": "inv_office_1004",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "invoice_number": "INV-1004",
+      "invoice_date": "2026-07-31",
+      "period_start": "2026-07-01",
+      "period_end": "2026-07-31",
+      "currency": "INR",
+      "subtotal_minor": 800000,
+      "tax_minor": 144000,
+      "total_minor": 944000,
+      "contract_id": "ct_off_004",
+      "payment_status": "paid"
+    },
+    {
+      "invoice_id": "inv_office_1005",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "invoice_number": "INV-1005",
+      "invoice_date": "2026-08-31",
+      "period_start": "2026-08-01",
+      "period_end": "2026-08-31",
+      "currency": "INR",
+      "subtotal_minor": 800000,
+      "tax_minor": 144000,
+      "total_minor": 944000,
+      "contract_id": "ct_off_004",
+      "payment_status": "paid"
+    },
+    {
+      "invoice_id": "inv_office_1006",
+      "vendor_id": "v_officepro",
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "invoice_number": "INV-1006",
+      "invoice_date": "2026-09-30",
+      "period_start": "2026-09-01",
+      "period_end": "2026-09-30",
+      "currency": "INR",
+      "subtotal_minor": 800000,
+      "tax_minor": 144000,
+      "total_minor": 944000,
+      "contract_id": "ct_off_004",
+      "payment_status": "paid"
+    },
+    {
+      "invoice_id": "inv_mh_2002",
+      "vendor_id": "v_marketinghub",
+      "vendor_name": "MarketingHub Technologies LLP",
+      "invoice_number": "INV-MH-2002",
+      "invoice_date": "2026-02-05",
+      "period_start": "2026-02-01",
+      "period_end": "2027-01-31",
+      "currency": "INR",
+      "subtotal_minor": 5000000,
+      "tax_minor": 900000,
+      "total_minor": 5900000,
+      "contract_id": "ct_mkt_002",
+      "payment_status": "paid"
+    },
+    {
+      "invoice_id": "inv_mh_2001",
+      "vendor_id": "v_marketinghub",
+      "vendor_name": "MarketingHub Technologies LLP",
+      "invoice_number": "INV-MH-2001",
+      "invoice_date": "2026-11-30",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "currency": "INR",
+      "subtotal_minor": 5000000,
+      "tax_minor": 900000,
+      "total_minor": 5900000,
+      "contract_id": "ct_mkt_002",
+      "payment_status": "unpaid"
+    },
+    {
+      "invoice_id": "inv_mnt_2601",
+      "vendor_id": "v_maintenanceplus",
+      "vendor_name": "MaintenancePlus Facility Services Pvt Ltd",
+      "invoice_number": "INV-MNT-2601",
+      "invoice_date": "2026-04-05",
+      "period_start": "2026-04-01",
+      "period_end": "2027-03-31",
+      "currency": "INR",
+      "subtotal_minor": 10000000,
+      "tax_minor": 1800000,
+      "total_minor": 11800000,
+      "contract_id": "ct_mnt_003",
+      "payment_status": "paid"
+    },
+    {
+      "invoice_id": "inv_gl_3001",
+      "vendor_id": "v_greenleaf",
+      "vendor_name": "GreenLeaf Stationery LLP",
+      "invoice_number": "INV-GL-3001",
+      "invoice_date": "2026-04-30",
+      "period_start": "2026-04-01",
+      "period_end": "2026-04-30",
+      "currency": "INR",
+      "subtotal_minor": 236000,
+      "tax_minor": 0,
+      "total_minor": 236000,
+      "contract_id": "ct_grn_007",
+      "payment_status": "paid"
+    },
+    {
+      "invoice_id": "inv_gl_3002",
+      "vendor_id": "v_greenleaf",
+      "vendor_name": "GreenLeaf Stationery LLP",
+      "invoice_number": "INV-GL-3002",
+      "invoice_date": "2026-05-31",
+      "period_start": "2026-05-01",
+      "period_end": "2026-05-31",
+      "currency": "INR",
+      "subtotal_minor": 236000,
+      "tax_minor": 0,
+      "total_minor": 236000,
+      "contract_id": "ct_grn_007",
+      "payment_status": "paid"
+    }
+  ],
+  "renewal_notices": [
+    {
+      "notice_id": "rn_mkt_001",
+      "vendor_id": "v_marketinghub",
+      "vendor_name": "MarketingHub Technologies LLP",
+      "referenced_contract": "CT-MKT-002",
+      "renewal_date": "2027-02-01",
+      "new_term_months": 12,
+      "new_price_minor": 5000000,
+      "currency": "INR"
+    },
+    {
+      "notice_id": "rn_mnt_001",
+      "vendor_id": "v_maintenanceplus",
+      "vendor_name": "MaintenancePlus Facility Services Pvt Ltd",
+      "referenced_contract": "CT-MNT-003",
+      "renewal_date": "2027-04-01",
+      "new_term_months": 12,
+      "new_price_minor": 12000000,
+      "currency": "INR"
+    },
+    {
+      "notice_id": "rn_grn_001",
+      "vendor_id": "v_greenleaf",
+      "vendor_name": "GreenLeaf Stationery LLP",
+      "referenced_contract": "CT-GRN-008",
+      "renewal_date": "2027-06-01",
+      "new_term_months": 12,
+      "new_price_minor": 2520000,
+      "currency": "INR"
+    }
+  ],
+  "contract_extractions": {
+    "doc_ct_abc_001": {
+      "document_id": "doc_ct_abc_001",
+      "contract_reference": "CT-ABC-001",
+      "fields": {
+        "vendor_legal_name": {
+          "value": "ABC Cloud Services Pvt Ltd",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "ABC Cloud Services Pvt Ltd"
+            }
+          ]
+        },
+        "contract_reference": {
+          "value": "CT-ABC-001",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Agreement Reference: CT-ABC-001"
+            }
+          ]
+        },
+        "effective_date": {
+          "value": "2026-04-01",
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "effective from 01 April 2026"
+            }
+          ]
+        },
+        "term_months": {
+          "value": 12,
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "term of 12 months"
+            }
+          ]
+        },
+        "expiration_date": {
+          "value": "2027-03-31",
+          "status": "derived",
+          "confidence": 0.95,
+          "evidence": []
+        },
+        "billing_frequency": {
+          "value": "monthly",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "monthly fee of Rs."
+            }
+          ]
+        },
+        "tax_treatment": {
+          "value": "exclusive",
+          "status": "extracted",
+          "confidence": 0.96,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "exclusive of applicable GST"
+            }
+          ]
+        },
+        "payment_terms": {
+          "value": "within 15 days of invoice",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "within 15 days of invoice"
+            }
+          ]
+        },
+        "auto_renewal": {
+          "value": false,
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "does not renew automatically"
+            }
+          ]
+        },
+        "renewal_term_months": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "notice_period": {
+          "value": {
+            "value": 30,
+            "unit": "days",
+            "day_type": "calendar",
+            "reference_point": "expiry",
+            "method": "written notice",
+            "ambiguous": false
+          },
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "30 days' prior written notice"
+            }
+          ]
+        },
+        "notice_method": {
+          "value": "written notice",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "prior written notice"
+            }
+          ]
+        },
+        "notice_clause_ambiguous": {
+          "value": false,
+          "status": "extracted",
+          "confidence": 0.85,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "30 days' prior written notice"
+            }
+          ]
+        },
+        "escalation": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "termination": {
+          "value": {
+            "termination_for_convenience": true,
+            "lock_in_months": 0,
+            "early_termination_fee_text": null,
+            "earliest_exit_date": null
+          },
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "no lock-in period and no early termination fee applies"
+            }
+          ]
+        }
+      },
+      "charge_components": [
+        {
+          "component_id": "comp_abc_hosting",
+          "name": "Cloud hosting and managed services",
+          "type": "recurring",
+          "amount_minor": 1000000,
+          "currency": "INR",
+          "frequency": "monthly",
+          "tax_treatment": "exclusive",
+          "unit": null,
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "monthly fee of Rs. 10,000 (Rupees Ten Thousand only), exclusive of applicable GST"
+            }
+          ]
+        }
+      ]
+    },
+    "doc_ct_off_004": {
+      "document_id": "doc_ct_off_004",
+      "contract_reference": "CT-OFF-004",
+      "fields": {
+        "vendor_legal_name": {
+          "value": "OfficePro Solutions Private Limited",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "OfficePro Solutions Private Limited"
+            }
+          ]
+        },
+        "contract_reference": {
+          "value": "CT-OFF-004",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Agreement Reference: CT-OFF-004"
+            }
+          ]
+        },
+        "effective_date": {
+          "value": "2026-04-01",
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "effective from 01 April 2026"
+            }
+          ]
+        },
+        "term_months": {
+          "value": 12,
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "term of 12 months"
+            }
+          ]
+        },
+        "expiration_date": {
+          "value": "2027-03-31",
+          "status": "derived",
+          "confidence": 0.95,
+          "evidence": []
+        },
+        "billing_frequency": {
+          "value": "monthly",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "12 equal monthly instalments"
+            }
+          ]
+        },
+        "tax_treatment": {
+          "value": "exclusive",
+          "status": "extracted",
+          "confidence": 0.96,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "exclusive of GST"
+            }
+          ]
+        },
+        "payment_terms": {
+          "value": "within 15 days of invoice",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "within 15 days of invoice"
+            }
+          ]
+        },
+        "auto_renewal": {
+          "value": false,
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "does not renew automatically"
+            }
+          ]
+        },
+        "renewal_term_months": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "notice_period": {
+          "value": {
+            "value": 30,
+            "unit": "days",
+            "day_type": "calendar",
+            "reference_point": "expiry",
+            "method": "written notice",
+            "ambiguous": false
+          },
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "30 days' prior written notice"
+            }
+          ]
+        },
+        "notice_method": {
+          "value": "written notice",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "prior written notice"
+            }
+          ]
+        },
+        "notice_clause_ambiguous": {
+          "value": false,
+          "status": "extracted",
+          "confidence": 0.85,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "30 days' prior written notice"
+            }
+          ]
+        },
+        "escalation": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "termination": {
+          "value": {
+            "termination_for_convenience": true,
+            "lock_in_months": 0,
+            "early_termination_fee_text": null,
+            "earliest_exit_date": null
+          },
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "no lock-in period and no early termination fee applies"
+            }
+          ]
+        }
+      },
+      "charge_components": [
+        {
+          "component_id": "comp_off_retainer",
+          "name": "Business process outsourcing retainer",
+          "type": "recurring",
+          "amount_minor": 9600000,
+          "currency": "INR",
+          "frequency": "annual",
+          "tax_treatment": "exclusive",
+          "unit": null,
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "annual fee is Rs. 96,000 (Rupees Ninety Six Thousand only), exclusive of GST, payable in 12 equal monthly instalments of Rs. 8,000 each"
+            }
+          ]
+        }
+      ]
+    },
+    "doc_ct_mkt_002": {
+      "document_id": "doc_ct_mkt_002",
+      "contract_reference": "CT-MKT-002",
+      "fields": {
+        "vendor_legal_name": {
+          "value": "MarketingHub Technologies LLP",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "MarketingHub Technologies LLP"
+            }
+          ]
+        },
+        "contract_reference": {
+          "value": "CT-MKT-002",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Agreement Reference: CT-MKT-002"
+            }
+          ]
+        },
+        "effective_date": {
+          "value": "2026-02-01",
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "effective from 01 February 2026"
+            }
+          ]
+        },
+        "term_months": {
+          "value": 12,
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "term of 12 months"
+            }
+          ]
+        },
+        "expiration_date": {
+          "value": "2027-01-31",
+          "status": "derived",
+          "confidence": 0.95,
+          "evidence": []
+        },
+        "billing_frequency": {
+          "value": "annual",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "annual Platform subscription fee"
+            }
+          ]
+        },
+        "tax_treatment": {
+          "value": "exclusive",
+          "status": "extracted",
+          "confidence": 0.96,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "exclusive of GST"
+            }
+          ]
+        },
+        "payment_terms": {
+          "value": "annually in advance",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "annually in advance"
+            }
+          ]
+        },
+        "auto_renewal": {
+          "value": true,
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "shall automatically renew"
+            }
+          ]
+        },
+        "renewal_term_months": {
+          "value": 12,
+          "status": "extracted",
+          "confidence": 0.93,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "further term of 12 months"
+            }
+          ]
+        },
+        "notice_period": {
+          "value": {
+            "value": 30,
+            "unit": "days",
+            "day_type": "calendar",
+            "reference_point": "expiry",
+            "method": "written notice",
+            "ambiguous": false
+          },
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "at least 30 days prior to the expiry"
+            }
+          ]
+        },
+        "notice_method": {
+          "value": "written notice",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "written notice of non-renewal"
+            }
+          ]
+        },
+        "notice_clause_ambiguous": {
+          "value": false,
+          "status": "extracted",
+          "confidence": 0.85,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "at least 30 days prior to the expiry"
+            }
+          ]
+        },
+        "escalation": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "termination": {
+          "value": {
+            "termination_for_convenience": true,
+            "lock_in_months": 0,
+            "early_termination_fee_text": null,
+            "earliest_exit_date": null
+          },
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "No lock-in or early termination fee applies"
+            }
+          ]
+        }
+      },
+      "charge_components": [
+        {
+          "component_id": "comp_mkt_platform",
+          "name": "Platform subscription",
+          "type": "recurring",
+          "amount_minor": 5000000,
+          "currency": "INR",
+          "frequency": "annual",
+          "tax_treatment": "exclusive",
+          "unit": null,
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "annual Platform subscription fee of Rs. 50,000 (Rupees Fifty Thousand only), exclusive of GST"
+            }
+          ]
+        },
+        {
+          "component_id": "comp_mkt_overage",
+          "name": "Event overage",
+          "type": "usage-based",
+          "amount_minor": null,
+          "currency": "INR",
+          "frequency": "usage-based",
+          "tax_treatment": "exclusive",
+          "unit": "per event",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Event overage shall be charged at Rs. 20 per event"
+            }
+          ]
+        }
+      ]
+    },
+    "doc_ct_mnt_003": {
+      "document_id": "doc_ct_mnt_003",
+      "contract_reference": "CT-MNT-003",
+      "fields": {
+        "vendor_legal_name": {
+          "value": "MaintenancePlus Facility Services Pvt Ltd",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "MaintenancePlus Facility Services Pvt Ltd"
+            }
+          ]
+        },
+        "contract_reference": {
+          "value": "CT-MNT-003",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Agreement Reference: CT-MNT-003"
+            }
+          ]
+        },
+        "effective_date": {
+          "value": "2026-04-01",
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "effective from 01 April 2026"
+            }
+          ]
+        },
+        "term_months": {
+          "value": 12,
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "term of 12 months"
+            }
+          ]
+        },
+        "expiration_date": {
+          "value": "2027-03-31",
+          "status": "derived",
+          "confidence": 0.95,
+          "evidence": []
+        },
+        "billing_frequency": {
+          "value": "annual",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "annual maintenance retainer of Rs."
+            }
+          ]
+        },
+        "tax_treatment": {
+          "value": "exclusive",
+          "status": "extracted",
+          "confidence": 0.96,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "exclusive of GST"
+            }
+          ]
+        },
+        "payment_terms": {
+          "value": "annually in advance",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "annually in advance"
+            }
+          ]
+        },
+        "auto_renewal": {
+          "value": true,
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "shall automatically renew"
+            }
+          ]
+        },
+        "renewal_term_months": {
+          "value": 12,
+          "status": "extracted",
+          "confidence": 0.93,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "further term of 12 months"
+            }
+          ]
+        },
+        "notice_period": {
+          "value": {
+            "value": 60,
+            "unit": "days",
+            "day_type": "calendar",
+            "reference_point": "expiry",
+            "method": "written notice",
+            "ambiguous": false
+          },
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "at least 60 days prior to expiry"
+            }
+          ]
+        },
+        "notice_method": {
+          "value": "written notice",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "written notice of non-renewal"
+            }
+          ]
+        },
+        "notice_clause_ambiguous": {
+          "value": false,
+          "status": "extracted",
+          "confidence": 0.85,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "at least 60 days prior to expiry"
+            }
+          ]
+        },
+        "escalation": {
+          "value": {
+            "type": "fixed_percent",
+            "rate_percent": "12",
+            "frequency": "annual",
+            "compounding": true,
+            "cap_percent": null,
+            "floor_percent": null,
+            "trigger": "on each renewal",
+            "clause_text": "The annual fee shall increase by 12% on a compounding basis on each renewal."
+          },
+          "status": "extracted",
+          "confidence": 0.93,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "annual fee shall increase by 12% on a compounding basis on each renewal"
+            }
+          ]
+        },
+        "termination": {
+          "value": {
+            "termination_for_convenience": true,
+            "lock_in_months": 0,
+            "early_termination_fee_text": null,
+            "earliest_exit_date": null
+          },
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "No lock-in applies and no early termination fee is payable"
+            }
+          ]
+        }
+      },
+      "charge_components": [
+        {
+          "component_id": "comp_mnt_retainer",
+          "name": "Annual maintenance retainer",
+          "type": "recurring",
+          "amount_minor": 10000000,
+          "currency": "INR",
+          "frequency": "annual",
+          "tax_treatment": "exclusive",
+          "unit": null,
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "annual maintenance retainer of Rs. 1,00,000 (Rupees One Lakh only), exclusive of GST"
+            }
+          ]
+        }
+      ]
+    },
+    "doc_ct_sec_005": {
+      "document_id": "doc_ct_sec_005",
+      "contract_reference": "CT-SEC-005",
+      "fields": {
+        "vendor_legal_name": {
+          "value": "SecureNet Internet Services Pvt Ltd",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "SecureNet Internet Services Pvt Ltd"
+            }
+          ]
+        },
+        "contract_reference": {
+          "value": "CT-SEC-005",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Agreement Reference: CT-SEC-005"
+            }
+          ]
+        },
+        "effective_date": {
+          "value": "2026-01-01",
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "effective from 01 January 2026"
+            }
+          ]
+        },
+        "term_months": {
+          "value": 36,
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "continues for 36 months"
+            }
+          ]
+        },
+        "expiration_date": {
+          "value": "2028-12-31",
+          "status": "derived",
+          "confidence": 0.95,
+          "evidence": []
+        },
+        "billing_frequency": {
+          "value": "monthly",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "monthly fee of Rs."
+            }
+          ]
+        },
+        "tax_treatment": {
+          "value": "exclusive",
+          "status": "extracted",
+          "confidence": 0.96,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "exclusive of GST"
+            }
+          ]
+        },
+        "payment_terms": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "auto_renewal": {
+          "value": false,
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "does not renew automatically"
+            }
+          ]
+        },
+        "renewal_term_months": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "notice_period": {
+          "value": {
+            "value": 60,
+            "unit": "days",
+            "day_type": "calendar",
+            "reference_point": "expiry",
+            "method": "written notice",
+            "ambiguous": false
+          },
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "60 days' prior written notice"
+            }
+          ]
+        },
+        "notice_method": {
+          "value": "written notice",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "prior written notice"
+            }
+          ]
+        },
+        "notice_clause_ambiguous": {
+          "value": false,
+          "status": "extracted",
+          "confidence": 0.85,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "60 days' prior written notice"
+            }
+          ]
+        },
+        "escalation": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "termination": {
+          "value": {
+            "termination_for_convenience": true,
+            "lock_in_months": 12,
+            "early_termination_fee_text": "50% of the remaining contract value plus outstanding dues",
+            "earliest_exit_date": null,
+            "minimum_commitment_text": "minimum contract value of 12 months"
+          },
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "lock-in period of 12 months"
+            }
+          ]
+        }
+      },
+      "charge_components": [
+        {
+          "component_id": "comp_sec_line",
+          "name": "Dedicated internet leased line",
+          "type": "recurring",
+          "amount_minor": 2500000,
+          "currency": "INR",
+          "frequency": "monthly",
+          "tax_treatment": "exclusive",
+          "unit": null,
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "monthly fee of Rs. 25,000 (Rupees Twenty Five Thousand only), exclusive of GST"
+            }
+          ]
+        }
+      ]
+    },
+    "doc_ct_amb_006": {
+      "document_id": "doc_ct_amb_006",
+      "contract_reference": "CT-AMB-006",
+      "fields": {
+        "vendor_legal_name": {
+          "value": "SecureNet Internet Services Pvt Ltd",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "SecureNet Internet Services Pvt Ltd"
+            }
+          ]
+        },
+        "contract_reference": {
+          "value": "CT-AMB-006",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Agreement Reference: CT-AMB-006"
+            }
+          ]
+        },
+        "effective_date": {
+          "value": "2026-10-01",
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "effective from 01 October 2026"
+            }
+          ]
+        },
+        "term_months": {
+          "value": 12,
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "term of 12 months"
+            }
+          ]
+        },
+        "expiration_date": {
+          "value": "2027-09-30",
+          "status": "derived",
+          "confidence": 0.95,
+          "evidence": []
+        },
+        "billing_frequency": {
+          "value": "monthly",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "monthly fee of Rs."
+            }
+          ]
+        },
+        "tax_treatment": {
+          "value": "exclusive",
+          "status": "extracted",
+          "confidence": 0.96,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "exclusive of GST"
+            }
+          ]
+        },
+        "payment_terms": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "auto_renewal": {
+          "value": true,
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "shall renew for a further term"
+            }
+          ]
+        },
+        "renewal_term_months": {
+          "value": 12,
+          "status": "extracted",
+          "confidence": 0.93,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "further term of 12 months"
+            }
+          ]
+        },
+        "notice_period": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0.25,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "reasonable prior written notice of non-renewal before the renewal date"
+            }
+          ]
+        },
+        "notice_method": {
+          "value": "written notice",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "prior written notice"
+            }
+          ]
+        },
+        "notice_clause_ambiguous": {
+          "value": true,
+          "status": "extracted",
+          "confidence": 0.85,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "reasonable prior written notice of non-renewal before the renewal date"
+            }
+          ]
+        },
+        "escalation": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "termination": {
+          "value": {
+            "termination_for_convenience": true,
+            "lock_in_months": 0,
+            "early_termination_fee_text": null,
+            "earliest_exit_date": null
+          },
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "No lock-in applies and no early termination fee is payable"
+            }
+          ]
+        }
+      },
+      "charge_components": [
+        {
+          "component_id": "comp_amb_fw",
+          "name": "Managed firewall add-on",
+          "type": "recurring",
+          "amount_minor": 800000,
+          "currency": "INR",
+          "frequency": "monthly",
+          "tax_treatment": "exclusive",
+          "unit": null,
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "monthly fee of Rs. 8,000 (Rupees Eight Thousand only), exclusive of GST"
+            }
+          ]
+        }
+      ]
+    },
+    "doc_ct_grn_007": {
+      "document_id": "doc_ct_grn_007",
+      "contract_reference": "CT-GRN-007",
+      "fields": {
+        "vendor_legal_name": {
+          "value": "GreenLeaf Stationery LLP",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "GreenLeaf Stationery LLP"
+            }
+          ]
+        },
+        "contract_reference": {
+          "value": "CT-GRN-007",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Agreement Reference: CT-GRN-007"
+            }
+          ]
+        },
+        "effective_date": {
+          "value": "2026-04-01",
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "effective from 01 April 2026"
+            }
+          ]
+        },
+        "term_months": {
+          "value": 12,
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "term of 12 months"
+            }
+          ]
+        },
+        "expiration_date": {
+          "value": "2027-03-31",
+          "status": "derived",
+          "confidence": 0.95,
+          "evidence": []
+        },
+        "billing_frequency": {
+          "value": "monthly",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "monthly fee of Rs."
+            }
+          ]
+        },
+        "tax_treatment": {
+          "value": "inclusive",
+          "status": "extracted",
+          "confidence": 0.96,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "inclusive of GST"
+            }
+          ]
+        },
+        "payment_terms": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "auto_renewal": {
+          "value": false,
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "does not renew automatically"
+            }
+          ]
+        },
+        "renewal_term_months": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "notice_period": {
+          "value": {
+            "value": 30,
+            "unit": "days",
+            "day_type": "calendar",
+            "reference_point": "expiry",
+            "method": "written notice",
+            "ambiguous": false
+          },
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "30 days' prior written notice"
+            }
+          ]
+        },
+        "notice_method": {
+          "value": "written notice",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "prior written notice"
+            }
+          ]
+        },
+        "notice_clause_ambiguous": {
+          "value": false,
+          "status": "extracted",
+          "confidence": 0.85,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "30 days' prior written notice"
+            }
+          ]
+        },
+        "escalation": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "termination": {
+          "value": {
+            "termination_for_convenience": true,
+            "lock_in_months": 0,
+            "early_termination_fee_text": null,
+            "earliest_exit_date": null
+          },
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "No lock-in applies and no early termination fee is payable"
+            }
+          ]
+        }
+      },
+      "charge_components": [
+        {
+          "component_id": "comp_grn_supplies",
+          "name": "Office supplies and stationery",
+          "type": "recurring",
+          "amount_minor": 236000,
+          "currency": "INR",
+          "frequency": "monthly",
+          "tax_treatment": "inclusive",
+          "unit": null,
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "monthly fee of Rs. 2,360 (Rupees Two Thousand Three Hundred and Sixty only), inclusive of GST"
+            }
+          ]
+        }
+      ]
+    },
+    "doc_ct_grn_008": {
+      "document_id": "doc_ct_grn_008",
+      "contract_reference": "CT-GRN-008",
+      "fields": {
+        "vendor_legal_name": {
+          "value": "GreenLeaf Stationery LLP",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "GreenLeaf Stationery LLP"
+            }
+          ]
+        },
+        "contract_reference": {
+          "value": "CT-GRN-008",
+          "status": "extracted",
+          "confidence": 0.98,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Agreement Reference: CT-GRN-008"
+            }
+          ]
+        },
+        "effective_date": {
+          "value": "2026-06-01",
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "effective from 01 June 2026"
+            }
+          ]
+        },
+        "term_months": {
+          "value": 12,
+          "status": "extracted",
+          "confidence": 0.97,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "term of 12 months"
+            }
+          ]
+        },
+        "expiration_date": {
+          "value": "2027-05-31",
+          "status": "derived",
+          "confidence": 0.95,
+          "evidence": []
+        },
+        "billing_frequency": {
+          "value": "annual",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "annual plan fee"
+            }
+          ]
+        },
+        "tax_treatment": {
+          "value": "exclusive",
+          "status": "extracted",
+          "confidence": 0.96,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "exclusive of GST"
+            }
+          ]
+        },
+        "payment_terms": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "auto_renewal": {
+          "value": false,
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "does not renew automatically"
+            }
+          ]
+        },
+        "renewal_term_months": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        },
+        "notice_period": {
+          "value": {
+            "value": 30,
+            "unit": "days",
+            "day_type": "calendar",
+            "reference_point": "expiry",
+            "method": "written notice",
+            "ambiguous": false
+          },
+          "status": "extracted",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "30 days' prior written notice of non-renewal before expiry"
+            }
+          ]
+        },
+        "notice_method": {
+          "value": "written notice",
+          "status": "extracted",
+          "confidence": 0.9,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "prior written notice"
+            }
+          ]
+        },
+        "notice_clause_ambiguous": {
+          "value": false,
+          "status": "extracted",
+          "confidence": 0.85,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "30 days' prior written notice of non-renewal before expiry"
+            }
+          ]
+        },
+        "escalation": {
+          "value": {
+            "type": "fixed_percent",
+            "rate_percent": "5",
+            "frequency": "annual",
+            "compounding": true,
+            "cap_percent": null,
+            "floor_percent": null,
+            "trigger": "on each renewal",
+            "clause_text": "The annual plan fee shall increase by 5% on a compounding basis on each renewal."
+          },
+          "status": "extracted",
+          "confidence": 0.93,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "annual plan fee shall increase by 5% on a compounding basis on each renewal"
+            }
+          ]
+        },
+        "termination": {
+          "value": null,
+          "status": "unknown",
+          "confidence": 0,
+          "evidence": []
+        }
+      },
+      "charge_components": [
+        {
+          "component_id": "comp_grn_annual",
+          "name": "Annual stationery supply plan",
+          "type": "recurring",
+          "amount_minor": 2400000,
+          "currency": "INR",
+          "frequency": "annual",
+          "tax_treatment": "exclusive",
+          "unit": null,
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "annual plan fee of Rs. 24,000 (Rupees Twenty Four Thousand only), exclusive of GST"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "organization_id": "org_acme",
+      "vendor_id": "v_securenet",
+      "category": "Insight",
+      "type": "Exit constraint",
+      "risk_level": "Informational",
+      "verification_status": "Informational",
+      "description": "Exit readiness for contract CT-SEC-005: termination for convenience allowed; 60 calendar days notice via written notice; lock-in 12 months; early-termination terms: \"50% of the remaining contract value plus outstanding dues\". Lock-in ends 2026-12-31. Earliest exit date 2027-01-01 (verify notice timing). This is a summary of the document, not legal advice.",
+      "contract_id": "ct_sec_005",
+      "calculation": {
+        "inputs": {
+          "termination_for_convenience": "true",
+          "lock_in_months": 12,
+          "lock_in_end_date": "2026-12-31",
+          "earliest_exit_date": "2027-01-01",
+          "early_termination_fee_text": "50% of the remaining contract value plus outstanding dues"
+        },
+        "formula": "summary of extracted termination terms — not legal advice",
+        "result_minor": null,
+        "assumptions": [
+          "Lock-in end derived from effective date + lock-in months (ends the day before the anniversary).",
+          "Earliest exit date does not model postal delivery time; fees that are not formulaic are quoted as text."
+        ]
+      },
+      "amount_minor": null,
+      "currency": "INR",
+      "impact_bucket": null,
+      "rule_version": "2.0.0",
+      "exit_readiness": {
+        "termination_for_convenience": true,
+        "lock_in_months": 12,
+        "early_termination_fee_text": "50% of the remaining contract value plus outstanding dues",
+        "lock_in_end_date": "2026-12-31",
+        "earliest_exit_date": "2027-01-01"
+      },
+      "finding_id": "fnd_1b7f7701ca43852e",
+      "lifecycle_status": "New",
+      "document_ids": [
+        "doc_ct_sec_005"
+      ],
+      "evidence_ids": [
+        "ev_doc_ct_sec_005_p1_vendor_legal_name_0",
+        "ev_doc_ct_sec_005_p1_contract_reference_0",
+        "ev_doc_ct_sec_005_p1_effective_date_0",
+        "ev_doc_ct_sec_005_p1_term_months_0",
+        "ev_doc_ct_sec_005_p1_billing_frequency_0",
+        "ev_doc_ct_sec_005_p1_tax_treatment_0",
+        "ev_doc_ct_sec_005_p1_auto_renewal_0",
+        "ev_doc_ct_sec_005_p1_notice_period_0",
+        "ev_doc_ct_sec_005_p1_notice_method_0",
+        "ev_doc_ct_sec_005_p1_notice_clause_ambiguous_0",
+        "ev_doc_ct_sec_005_p1_termination_0",
+        "ev_doc_ct_sec_005_p1_comp_sec_line_0"
+      ],
+      "evidence_quotes": [
+        {
+          "evidence_id": "ev_doc_ct_sec_005_p1_vendor_legal_name_0",
+          "document_id": "doc_ct_sec_005",
+          "page": 1,
+          "quote": "SecureNet Internet Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_ct_sec_005_p1_contract_reference_0",
+          "document_id": "doc_ct_sec_005",
+          "page": 1,
+          "quote": "Agreement Reference: CT-SEC-005"
+        },
+        {
+          "evidence_id": "ev_doc_ct_sec_005_p1_effective_date_0",
+          "document_id": "doc_ct_sec_005",
+          "page": 1,
+          "quote": "effective from 01 January 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_sec_005_p1_term_months_0",
+          "document_id": "doc_ct_sec_005",
+          "page": 1,
+          "quote": "continues for 36 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_sec_005_p1_billing_frequency_0",
+          "document_id": "doc_ct_sec_005",
+          "page": 1,
+          "quote": "monthly fee of Rs."
+        },
+        {
+          "evidence_id": "ev_doc_ct_sec_005_p1_tax_treatment_0",
+          "document_id": "doc_ct_sec_005",
+          "page": 1,
+          "quote": "exclusive of GST"
+        },
+        {
+          "evidence_id": "ev_doc_ct_sec_005_p1_auto_renewal_0",
+          "document_id": "doc_ct_sec_005",
+          "page": 1,
+          "quote": "does not renew automatically"
+        },
+        {
+          "evidence_id": "ev_doc_ct_sec_005_p1_notice_period_0",
+          "document_id": "doc_ct_sec_005",
+          "page": 1,
+          "quote": "60 days' prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_sec_005_p1_notice_method_0",
+          "document_id": "doc_ct_sec_005",
+          "page": 1,
+          "quote": "prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_sec_005_p1_notice_clause_ambiguous_0",
+          "document_id": "doc_ct_sec_005",
+          "page": 1,
+          "quote": "60 days' prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_sec_005_p1_termination_0",
+          "document_id": "doc_ct_sec_005",
+          "page": 1,
+          "quote": "lock-in period of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_sec_005_p1_comp_sec_line_0",
+          "document_id": "doc_ct_sec_005",
+          "page": 1,
+          "quote": "monthly fee of Rs. 25,000 (Rupees Twenty Five Thousand only), exclusive of GST"
+        }
+      ],
+      "vendor_name": "SecureNet Internet Services Pvt Ltd",
+      "amount_display": null,
+      "documents": [
+        {
+          "document_id": "doc_ct_sec_005",
+          "document_type": "contract",
+          "filename": "doc_ct_sec_005.pdf",
+          "vendor_name": "SecureNet Internet Services Pvt Ltd"
+        }
+      ]
+    },
+    {
+      "organization_id": "org_acme",
+      "vendor_id": "v_maintenanceplus",
+      "category": "Insight",
+      "type": "Escalation clause (forecast)",
+      "risk_level": "Informational",
+      "verification_status": "Informational",
+      "description": "Escalation clause insight: contract CT-MNT-003 allows a fixed 12% annual increase. Expected year-2 price: ₹1,12,000 if compounding; a clause alone is not leakage and becomes a finding only if an invoice or renewal notice deviates.",
+      "contract_id": "ct_mnt_003",
+      "calculation": {
+        "inputs": {
+          "base_annual_amount_minor": 10000000,
+          "rate_percent": "12",
+          "contract_year": 2,
+          "expected_compounding_minor": 11200000,
+          "expected_linear_minor": 11200000
+        },
+        "formula": "base × (1 + rate)^(n−1) [compounding] / base × (1 + rate × (n−1)) [linear]",
+        "result_minor": null,
+        "assumptions": [
+          "Clause specifies compounding annually."
+        ]
+      },
+      "amount_minor": null,
+      "currency": "INR",
+      "impact_bucket": null,
+      "rule_version": "2.0.0",
+      "finding_id": "fnd_20afedd62bd048f7",
+      "lifecycle_status": "New",
+      "document_ids": [
+        "doc_ct_mnt_003"
+      ],
+      "evidence_ids": [
+        "ev_doc_ct_mnt_003_p1_vendor_legal_name_0",
+        "ev_doc_ct_mnt_003_p1_contract_reference_0",
+        "ev_doc_ct_mnt_003_p1_effective_date_0",
+        "ev_doc_ct_mnt_003_p1_term_months_0",
+        "ev_doc_ct_mnt_003_p1_billing_frequency_0",
+        "ev_doc_ct_mnt_003_p1_tax_treatment_0",
+        "ev_doc_ct_mnt_003_p1_payment_terms_0",
+        "ev_doc_ct_mnt_003_p1_auto_renewal_0",
+        "ev_doc_ct_mnt_003_p1_renewal_term_months_0",
+        "ev_doc_ct_mnt_003_p1_notice_period_0",
+        "ev_doc_ct_mnt_003_p1_notice_method_0",
+        "ev_doc_ct_mnt_003_p1_notice_clause_ambiguous_0",
+        "ev_doc_ct_mnt_003_p1_escalation_0",
+        "ev_doc_ct_mnt_003_p1_termination_0",
+        "ev_doc_ct_mnt_003_p1_comp_mnt_retainer_0"
+      ],
+      "evidence_quotes": [
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_vendor_legal_name_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "MaintenancePlus Facility Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_contract_reference_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "Agreement Reference: CT-MNT-003"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_effective_date_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "effective from 01 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_term_months_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_billing_frequency_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "annual maintenance retainer of Rs."
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_tax_treatment_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "exclusive of GST"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_payment_terms_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "annually in advance"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_auto_renewal_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "shall automatically renew"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_renewal_term_months_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "further term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_notice_period_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "at least 60 days prior to expiry"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_notice_method_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "written notice of non-renewal"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_notice_clause_ambiguous_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "at least 60 days prior to expiry"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_escalation_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "annual fee shall increase by 12% on a compounding basis on each renewal"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_termination_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "No lock-in applies and no early termination fee is payable"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_comp_mnt_retainer_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "annual maintenance retainer of Rs. 1,00,000 (Rupees One Lakh only), exclusive of GST"
+        }
+      ],
+      "vendor_name": "MaintenancePlus Facility Services Pvt Ltd",
+      "amount_display": null,
+      "documents": [
+        {
+          "document_id": "doc_ct_mnt_003",
+          "document_type": "contract",
+          "filename": "doc_ct_mnt_003.pdf",
+          "vendor_name": "MaintenancePlus Facility Services Pvt Ltd"
+        }
+      ]
+    },
+    {
+      "organization_id": "org_acme",
+      "vendor_id": "v_abc",
+      "category": "Billing",
+      "type": "Billing discrepancy",
+      "risk_level": "High",
+      "verification_status": "Verified difference",
+      "description": "Potential discrepancy: invoice INV-ABC-2605 bills ₹14,000 for \"Cloud hosting and managed services\", ₹4,000 above the contract text we extracted (₹10,000 per monthly). Needs verification. Tax effect at the invoice rate: ₹720; total difference including tax: ₹4,720.",
+      "contract_id": "ct_abc_001",
+      "invoice_id": "inv_abc_2605",
+      "calculation": {
+        "inputs": {
+          "contract_amount_minor": 1000000,
+          "contract_frequency": "monthly",
+          "expected_for_invoice_period_minor": 1000000,
+          "invoice_line_amount_minor": 1400000,
+          "invoice_frequency": "monthly",
+          "invoice_subtotal_minor": 1400000,
+          "invoice_tax_minor": 252000,
+          "comparison_basis": "pre-tax",
+          "cumulative_overbilled_minor": 1200000
+        },
+        "formula": "invoiced pre-tax amount − contractual amount normalized to billing period",
+        "result_minor": 400000,
+        "assumptions": [
+          "Tax effect of the difference is computed at the invoice effective tax rate (tax ÷ subtotal) and shown separately."
+        ]
+      },
+      "amount_minor": 400000,
+      "currency": "INR",
+      "impact_bucket": "Recoverable",
+      "run_rate_annual_minor": 4800000,
+      "run_rate_key": "ct_abc_001::comp_abc_hosting",
+      "rule_version": "2.0.0",
+      "finding_id": "fnd_339458ae4c322068",
+      "lifecycle_status": "New",
+      "document_ids": [
+        "doc_ct_abc_001",
+        "doc_inv_abc_2605"
+      ],
+      "evidence_ids": [
+        "ev_doc_inv_abc_2605_p1_line_abc_2605_0",
+        "ev_doc_ct_abc_001_p1_comp_abc_hosting_0",
+        "ev_doc_inv_abc_2605_p1_invoice_number_0",
+        "ev_doc_inv_abc_2605_p1_vendor_0",
+        "ev_doc_inv_abc_2605_p1_invoice_date_0",
+        "ev_doc_inv_abc_2605_p1_billing_period_start_0",
+        "ev_doc_inv_abc_2605_p1_billing_period_end_0",
+        "ev_doc_inv_abc_2605_p1_due_date_0",
+        "ev_doc_inv_abc_2605_p1_contract_reference_0",
+        "ev_doc_inv_abc_2605_p1_currency_0",
+        "ev_doc_inv_abc_2605_p1_tax_treatment_0",
+        "ev_doc_inv_abc_2605_p1_subtotal_0",
+        "ev_doc_inv_abc_2605_p1_tax_0",
+        "ev_doc_inv_abc_2605_p1_total_0",
+        "ev_doc_ct_abc_001_p1_vendor_legal_name_0",
+        "ev_doc_ct_abc_001_p1_contract_reference_0",
+        "ev_doc_ct_abc_001_p1_effective_date_0",
+        "ev_doc_ct_abc_001_p1_term_months_0",
+        "ev_doc_ct_abc_001_p1_billing_frequency_0",
+        "ev_doc_ct_abc_001_p1_tax_treatment_0",
+        "ev_doc_ct_abc_001_p1_payment_terms_0",
+        "ev_doc_ct_abc_001_p1_auto_renewal_0",
+        "ev_doc_ct_abc_001_p1_notice_period_0",
+        "ev_doc_ct_abc_001_p1_notice_method_0",
+        "ev_doc_ct_abc_001_p1_notice_clause_ambiguous_0",
+        "ev_doc_ct_abc_001_p1_termination_0"
+      ],
+      "evidence_quotes": [
+        {
+          "evidence_id": "ev_doc_inv_abc_2605_p1_line_abc_2605_0",
+          "document_id": "doc_inv_abc_2605",
+          "page": 1,
+          "quote": "Cloud hosting and managed services - May 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_comp_abc_hosting_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "monthly fee of Rs. 10,000 (Rupees Ten Thousand only), exclusive of applicable GST"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2605_p1_invoice_number_0",
+          "document_id": "doc_inv_abc_2605",
+          "page": 1,
+          "quote": "Invoice Number: INV-ABC-2605"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2605_p1_vendor_0",
+          "document_id": "doc_inv_abc_2605",
+          "page": 1,
+          "quote": "Vendor: ABC Cloud Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2605_p1_invoice_date_0",
+          "document_id": "doc_inv_abc_2605",
+          "page": 1,
+          "quote": "Invoice Date: 31 May 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2605_p1_billing_period_start_0",
+          "document_id": "doc_inv_abc_2605",
+          "page": 1,
+          "quote": "Billing Period: 01 May 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2605_p1_billing_period_end_0",
+          "document_id": "doc_inv_abc_2605",
+          "page": 1,
+          "quote": "to 31 May 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2605_p1_due_date_0",
+          "document_id": "doc_inv_abc_2605",
+          "page": 1,
+          "quote": "Due Date: 15 June 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2605_p1_contract_reference_0",
+          "document_id": "doc_inv_abc_2605",
+          "page": 1,
+          "quote": "Contract Reference: CT-ABC-001"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2605_p1_currency_0",
+          "document_id": "doc_inv_abc_2605",
+          "page": 1,
+          "quote": "Currency: INR"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2605_p1_tax_treatment_0",
+          "document_id": "doc_inv_abc_2605",
+          "page": 1,
+          "quote": "GST @ "
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2605_p1_subtotal_0",
+          "document_id": "doc_inv_abc_2605",
+          "page": 1,
+          "quote": "Subtotal: Rs. 14,000.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2605_p1_tax_0",
+          "document_id": "doc_inv_abc_2605",
+          "page": 1,
+          "quote": "GST @ 18%: Rs. 2,520.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2605_p1_total_0",
+          "document_id": "doc_inv_abc_2605",
+          "page": 1,
+          "quote": "Total: Rs. 16,520.00"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_vendor_legal_name_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "ABC Cloud Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_contract_reference_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "Agreement Reference: CT-ABC-001"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_effective_date_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "effective from 01 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_term_months_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_billing_frequency_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "monthly fee of Rs."
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_tax_treatment_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "exclusive of applicable GST"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_payment_terms_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "within 15 days of invoice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_auto_renewal_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "does not renew automatically"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_notice_period_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "30 days' prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_notice_method_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_notice_clause_ambiguous_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "30 days' prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_termination_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "no lock-in period and no early termination fee applies"
+        }
+      ],
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "amount_display": "₹4,000",
+      "documents": [
+        {
+          "document_id": "doc_ct_abc_001",
+          "document_type": "contract",
+          "filename": "doc_ct_abc_001.pdf",
+          "vendor_name": "ABC Cloud Services Pvt Ltd"
+        },
+        {
+          "document_id": "doc_inv_abc_2605",
+          "document_type": "invoice",
+          "filename": "doc_inv_abc_2605.pdf",
+          "vendor_name": "ABC Cloud Services Pvt Ltd"
+        }
+      ]
+    },
+    {
+      "organization_id": "org_acme",
+      "vendor_id": "v_marketinghub",
+      "category": "Billing",
+      "type": "Not comparable item",
+      "risk_level": "Needs review",
+      "verification_status": "Not comparable",
+      "description": "Not comparable — manual review needed: invoice INV-MH-2001 line \"Event overage (2,500 events x Rs. 20) - November 2026\" could not be compared with contract CT-MKT-002. Contract component is usage-based — not auto-comparable (routed to manual review).",
+      "contract_id": "ct_mkt_002",
+      "invoice_id": "inv_mh_2001",
+      "calculation": {
+        "inputs": {
+          "contract_component_amount_minor": "",
+          "contract_component_frequency": "usage-based",
+          "invoice_line_amount_minor": 5000000,
+          "invoice_currency": "INR",
+          "contract_currency": "INR"
+        },
+        "formula": "not comparable — excluded from exposure and savings",
+        "result_minor": null,
+        "assumptions": []
+      },
+      "amount_minor": null,
+      "currency": "INR",
+      "impact_bucket": null,
+      "rule_version": "2.0.0",
+      "finding_id": "fnd_3874c66db0d32b10",
+      "lifecycle_status": "New",
+      "document_ids": [
+        "doc_ct_mkt_002",
+        "doc_inv_mh_2001_usage"
+      ],
+      "evidence_ids": [
+        "ev_doc_inv_mh_2001_usage_p1_line_mh_2001_usage_0",
+        "ev_doc_ct_mkt_002_p1_comp_mkt_overage_0",
+        "ev_doc_inv_mh_2001_usage_p1_invoice_number_0",
+        "ev_doc_inv_mh_2001_usage_p1_vendor_0",
+        "ev_doc_inv_mh_2001_usage_p1_invoice_date_0",
+        "ev_doc_inv_mh_2001_usage_p1_billing_period_start_0",
+        "ev_doc_inv_mh_2001_usage_p1_billing_period_end_0",
+        "ev_doc_inv_mh_2001_usage_p1_due_date_0",
+        "ev_doc_inv_mh_2001_usage_p1_contract_reference_0",
+        "ev_doc_inv_mh_2001_usage_p1_currency_0",
+        "ev_doc_inv_mh_2001_usage_p1_tax_treatment_0",
+        "ev_doc_inv_mh_2001_usage_p1_subtotal_0",
+        "ev_doc_inv_mh_2001_usage_p1_tax_0",
+        "ev_doc_inv_mh_2001_usage_p1_total_0",
+        "ev_doc_ct_mkt_002_p1_vendor_legal_name_0",
+        "ev_doc_ct_mkt_002_p1_contract_reference_0",
+        "ev_doc_ct_mkt_002_p1_effective_date_0",
+        "ev_doc_ct_mkt_002_p1_term_months_0",
+        "ev_doc_ct_mkt_002_p1_billing_frequency_0",
+        "ev_doc_ct_mkt_002_p1_tax_treatment_0",
+        "ev_doc_ct_mkt_002_p1_payment_terms_0",
+        "ev_doc_ct_mkt_002_p1_auto_renewal_0",
+        "ev_doc_ct_mkt_002_p1_renewal_term_months_0",
+        "ev_doc_ct_mkt_002_p1_notice_period_0",
+        "ev_doc_ct_mkt_002_p1_notice_method_0",
+        "ev_doc_ct_mkt_002_p1_notice_clause_ambiguous_0",
+        "ev_doc_ct_mkt_002_p1_termination_0",
+        "ev_doc_ct_mkt_002_p1_comp_mkt_platform_0"
+      ],
+      "evidence_quotes": [
+        {
+          "evidence_id": "ev_doc_inv_mh_2001_usage_p1_line_mh_2001_usage_0",
+          "document_id": "doc_inv_mh_2001_usage",
+          "page": 1,
+          "quote": "Event overage (2,500 events x Rs. 20) - November 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_comp_mkt_overage_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "Event overage shall be charged at Rs. 20 per event"
+        },
+        {
+          "evidence_id": "ev_doc_inv_mh_2001_usage_p1_invoice_number_0",
+          "document_id": "doc_inv_mh_2001_usage",
+          "page": 1,
+          "quote": "Invoice Number: INV-MH-2001"
+        },
+        {
+          "evidence_id": "ev_doc_inv_mh_2001_usage_p1_vendor_0",
+          "document_id": "doc_inv_mh_2001_usage",
+          "page": 1,
+          "quote": "Vendor: MarketingHub Technologies LLP"
+        },
+        {
+          "evidence_id": "ev_doc_inv_mh_2001_usage_p1_invoice_date_0",
+          "document_id": "doc_inv_mh_2001_usage",
+          "page": 1,
+          "quote": "Invoice Date: 30 November 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_mh_2001_usage_p1_billing_period_start_0",
+          "document_id": "doc_inv_mh_2001_usage",
+          "page": 1,
+          "quote": "Billing Period: 01 November 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_mh_2001_usage_p1_billing_period_end_0",
+          "document_id": "doc_inv_mh_2001_usage",
+          "page": 1,
+          "quote": "to 30 November 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_mh_2001_usage_p1_due_date_0",
+          "document_id": "doc_inv_mh_2001_usage",
+          "page": 1,
+          "quote": "Due Date: 15 December 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_mh_2001_usage_p1_contract_reference_0",
+          "document_id": "doc_inv_mh_2001_usage",
+          "page": 1,
+          "quote": "Contract Reference: CT-MKT-002"
+        },
+        {
+          "evidence_id": "ev_doc_inv_mh_2001_usage_p1_currency_0",
+          "document_id": "doc_inv_mh_2001_usage",
+          "page": 1,
+          "quote": "Currency: INR"
+        },
+        {
+          "evidence_id": "ev_doc_inv_mh_2001_usage_p1_tax_treatment_0",
+          "document_id": "doc_inv_mh_2001_usage",
+          "page": 1,
+          "quote": "GST @ "
+        },
+        {
+          "evidence_id": "ev_doc_inv_mh_2001_usage_p1_subtotal_0",
+          "document_id": "doc_inv_mh_2001_usage",
+          "page": 1,
+          "quote": "Subtotal: Rs. 50,000.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_mh_2001_usage_p1_tax_0",
+          "document_id": "doc_inv_mh_2001_usage",
+          "page": 1,
+          "quote": "GST @ 18%: Rs. 9,000.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_mh_2001_usage_p1_total_0",
+          "document_id": "doc_inv_mh_2001_usage",
+          "page": 1,
+          "quote": "Total: Rs. 59,000.00"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_vendor_legal_name_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "MarketingHub Technologies LLP"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_contract_reference_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "Agreement Reference: CT-MKT-002"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_effective_date_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "effective from 01 February 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_term_months_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_billing_frequency_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "annual Platform subscription fee"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_tax_treatment_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "exclusive of GST"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_payment_terms_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "annually in advance"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_auto_renewal_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "shall automatically renew"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_renewal_term_months_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "further term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_notice_period_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "at least 30 days prior to the expiry"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_notice_method_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "written notice of non-renewal"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_notice_clause_ambiguous_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "at least 30 days prior to the expiry"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_termination_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "No lock-in or early termination fee applies"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_comp_mkt_platform_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "annual Platform subscription fee of Rs. 50,000 (Rupees Fifty Thousand only), exclusive of GST"
+        }
+      ],
+      "vendor_name": "MarketingHub Technologies LLP",
+      "amount_display": null,
+      "documents": [
+        {
+          "document_id": "doc_ct_mkt_002",
+          "document_type": "contract",
+          "filename": "doc_ct_mkt_002.pdf",
+          "vendor_name": "MarketingHub Technologies LLP"
+        },
+        {
+          "document_id": "doc_inv_mh_2001_usage",
+          "document_type": "invoice",
+          "filename": "doc_inv_mh_2001_usage.pdf",
+          "vendor_name": "MarketingHub Technologies LLP"
+        }
+      ]
+    },
+    {
+      "organization_id": "org_acme",
+      "vendor_id": "v_abc",
+      "category": "Billing",
+      "type": "Billing discrepancy",
+      "risk_level": "High",
+      "verification_status": "Verified difference",
+      "description": "Potential discrepancy: invoice INV-ABC-2604 bills ₹14,000 for \"Cloud hosting and managed services\", ₹4,000 above the contract text we extracted (₹10,000 per monthly). Needs verification. Tax effect at the invoice rate: ₹720; total difference including tax: ₹4,720.",
+      "contract_id": "ct_abc_001",
+      "invoice_id": "inv_abc_2604",
+      "calculation": {
+        "inputs": {
+          "contract_amount_minor": 1000000,
+          "contract_frequency": "monthly",
+          "expected_for_invoice_period_minor": 1000000,
+          "invoice_line_amount_minor": 1400000,
+          "invoice_frequency": "monthly",
+          "invoice_subtotal_minor": 1400000,
+          "invoice_tax_minor": 252000,
+          "comparison_basis": "pre-tax",
+          "cumulative_overbilled_minor": 1200000
+        },
+        "formula": "invoiced pre-tax amount − contractual amount normalized to billing period",
+        "result_minor": 400000,
+        "assumptions": [
+          "Tax effect of the difference is computed at the invoice effective tax rate (tax ÷ subtotal) and shown separately."
+        ]
+      },
+      "amount_minor": 400000,
+      "currency": "INR",
+      "impact_bucket": "Recoverable",
+      "run_rate_annual_minor": 4800000,
+      "run_rate_key": "ct_abc_001::comp_abc_hosting",
+      "rule_version": "2.0.0",
+      "finding_id": "fnd_388db0415b0bcb62",
+      "lifecycle_status": "New",
+      "document_ids": [
+        "doc_ct_abc_001",
+        "doc_inv_abc_2604"
+      ],
+      "evidence_ids": [
+        "ev_doc_inv_abc_2604_p1_line_abc_2604_0",
+        "ev_doc_ct_abc_001_p1_comp_abc_hosting_0",
+        "ev_doc_inv_abc_2604_p1_invoice_number_0",
+        "ev_doc_inv_abc_2604_p1_vendor_0",
+        "ev_doc_inv_abc_2604_p1_invoice_date_0",
+        "ev_doc_inv_abc_2604_p1_billing_period_start_0",
+        "ev_doc_inv_abc_2604_p1_billing_period_end_0",
+        "ev_doc_inv_abc_2604_p1_due_date_0",
+        "ev_doc_inv_abc_2604_p1_contract_reference_0",
+        "ev_doc_inv_abc_2604_p1_currency_0",
+        "ev_doc_inv_abc_2604_p1_tax_treatment_0",
+        "ev_doc_inv_abc_2604_p1_subtotal_0",
+        "ev_doc_inv_abc_2604_p1_tax_0",
+        "ev_doc_inv_abc_2604_p1_total_0",
+        "ev_doc_ct_abc_001_p1_vendor_legal_name_0",
+        "ev_doc_ct_abc_001_p1_contract_reference_0",
+        "ev_doc_ct_abc_001_p1_effective_date_0",
+        "ev_doc_ct_abc_001_p1_term_months_0",
+        "ev_doc_ct_abc_001_p1_billing_frequency_0",
+        "ev_doc_ct_abc_001_p1_tax_treatment_0",
+        "ev_doc_ct_abc_001_p1_payment_terms_0",
+        "ev_doc_ct_abc_001_p1_auto_renewal_0",
+        "ev_doc_ct_abc_001_p1_notice_period_0",
+        "ev_doc_ct_abc_001_p1_notice_method_0",
+        "ev_doc_ct_abc_001_p1_notice_clause_ambiguous_0",
+        "ev_doc_ct_abc_001_p1_termination_0"
+      ],
+      "evidence_quotes": [
+        {
+          "evidence_id": "ev_doc_inv_abc_2604_p1_line_abc_2604_0",
+          "document_id": "doc_inv_abc_2604",
+          "page": 1,
+          "quote": "Cloud hosting and managed services - April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_comp_abc_hosting_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "monthly fee of Rs. 10,000 (Rupees Ten Thousand only), exclusive of applicable GST"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2604_p1_invoice_number_0",
+          "document_id": "doc_inv_abc_2604",
+          "page": 1,
+          "quote": "Invoice Number: INV-ABC-2604"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2604_p1_vendor_0",
+          "document_id": "doc_inv_abc_2604",
+          "page": 1,
+          "quote": "Vendor: ABC Cloud Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2604_p1_invoice_date_0",
+          "document_id": "doc_inv_abc_2604",
+          "page": 1,
+          "quote": "Invoice Date: 30 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2604_p1_billing_period_start_0",
+          "document_id": "doc_inv_abc_2604",
+          "page": 1,
+          "quote": "Billing Period: 01 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2604_p1_billing_period_end_0",
+          "document_id": "doc_inv_abc_2604",
+          "page": 1,
+          "quote": "to 30 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2604_p1_due_date_0",
+          "document_id": "doc_inv_abc_2604",
+          "page": 1,
+          "quote": "Due Date: 15 May 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2604_p1_contract_reference_0",
+          "document_id": "doc_inv_abc_2604",
+          "page": 1,
+          "quote": "Contract Reference: CT-ABC-001"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2604_p1_currency_0",
+          "document_id": "doc_inv_abc_2604",
+          "page": 1,
+          "quote": "Currency: INR"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2604_p1_tax_treatment_0",
+          "document_id": "doc_inv_abc_2604",
+          "page": 1,
+          "quote": "GST @ "
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2604_p1_subtotal_0",
+          "document_id": "doc_inv_abc_2604",
+          "page": 1,
+          "quote": "Subtotal: Rs. 14,000.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2604_p1_tax_0",
+          "document_id": "doc_inv_abc_2604",
+          "page": 1,
+          "quote": "GST @ 18%: Rs. 2,520.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2604_p1_total_0",
+          "document_id": "doc_inv_abc_2604",
+          "page": 1,
+          "quote": "Total: Rs. 16,520.00"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_vendor_legal_name_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "ABC Cloud Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_contract_reference_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "Agreement Reference: CT-ABC-001"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_effective_date_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "effective from 01 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_term_months_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_billing_frequency_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "monthly fee of Rs."
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_tax_treatment_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "exclusive of applicable GST"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_payment_terms_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "within 15 days of invoice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_auto_renewal_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "does not renew automatically"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_notice_period_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "30 days' prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_notice_method_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_notice_clause_ambiguous_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "30 days' prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_termination_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "no lock-in period and no early termination fee applies"
+        }
+      ],
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "amount_display": "₹4,000",
+      "documents": [
+        {
+          "document_id": "doc_ct_abc_001",
+          "document_type": "contract",
+          "filename": "doc_ct_abc_001.pdf",
+          "vendor_name": "ABC Cloud Services Pvt Ltd"
+        },
+        {
+          "document_id": "doc_inv_abc_2604",
+          "document_type": "invoice",
+          "filename": "doc_inv_abc_2604.pdf",
+          "vendor_name": "ABC Cloud Services Pvt Ltd"
+        }
+      ]
+    },
+    {
+      "organization_id": "org_acme",
+      "vendor_id": "v_maintenanceplus",
+      "category": "Deadline",
+      "type": "Renewal / notice deadline",
+      "risk_level": "Medium",
+      "verification_status": "Verified difference",
+      "description": "Renewal deadline: contract CT-MNT-003 auto-renews. The contractual notice deadline is 2027-01-30 (44 days from 2026-12-17). Send notice by 2027-01-30 via written notice.",
+      "contract_id": "ct_mnt_003",
+      "calculation": {
+        "inputs": {
+          "reference_date": "2027-03-31",
+          "reference_point": "expiry",
+          "notice_period_value": 60,
+          "notice_period_unit": "days",
+          "notice_period_day_type": "calendar",
+          "as_of_date": "2026-12-17",
+          "days_remaining": 44,
+          "reminder_offset_days": 14
+        },
+        "formula": "notice deadline = reference date − notice period",
+        "result_minor": null,
+        "assumptions": [
+          "Expiration date was derived from the term length; confirm it.",
+          "Notice period of 60 calendar days subtracted from 2027-03-31.",
+          "Internal reminder is 14 days before the contractual deadline (not the contractual date itself)."
+        ]
+      },
+      "amount_minor": null,
+      "currency": "INR",
+      "impact_bucket": null,
+      "rule_version": "2.0.0",
+      "notice_deadline": "2027-01-30",
+      "reminder_date": "2027-01-16",
+      "days_remaining": 44,
+      "notice_method": "written notice",
+      "commitment_value_minor": 10000000,
+      "finding_id": "fnd_4a59f2d830f58ad3",
+      "lifecycle_status": "New",
+      "document_ids": [
+        "doc_ct_mnt_003"
+      ],
+      "evidence_ids": [
+        "ev_doc_ct_mnt_003_p1_vendor_legal_name_0",
+        "ev_doc_ct_mnt_003_p1_contract_reference_0",
+        "ev_doc_ct_mnt_003_p1_effective_date_0",
+        "ev_doc_ct_mnt_003_p1_term_months_0",
+        "ev_doc_ct_mnt_003_p1_billing_frequency_0",
+        "ev_doc_ct_mnt_003_p1_tax_treatment_0",
+        "ev_doc_ct_mnt_003_p1_payment_terms_0",
+        "ev_doc_ct_mnt_003_p1_auto_renewal_0",
+        "ev_doc_ct_mnt_003_p1_renewal_term_months_0",
+        "ev_doc_ct_mnt_003_p1_notice_period_0",
+        "ev_doc_ct_mnt_003_p1_notice_method_0",
+        "ev_doc_ct_mnt_003_p1_notice_clause_ambiguous_0",
+        "ev_doc_ct_mnt_003_p1_escalation_0",
+        "ev_doc_ct_mnt_003_p1_termination_0",
+        "ev_doc_ct_mnt_003_p1_comp_mnt_retainer_0"
+      ],
+      "evidence_quotes": [
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_vendor_legal_name_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "MaintenancePlus Facility Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_contract_reference_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "Agreement Reference: CT-MNT-003"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_effective_date_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "effective from 01 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_term_months_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_billing_frequency_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "annual maintenance retainer of Rs."
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_tax_treatment_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "exclusive of GST"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_payment_terms_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "annually in advance"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_auto_renewal_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "shall automatically renew"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_renewal_term_months_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "further term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_notice_period_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "at least 60 days prior to expiry"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_notice_method_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "written notice of non-renewal"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_notice_clause_ambiguous_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "at least 60 days prior to expiry"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_escalation_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "annual fee shall increase by 12% on a compounding basis on each renewal"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_termination_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "No lock-in applies and no early termination fee is payable"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_comp_mnt_retainer_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "annual maintenance retainer of Rs. 1,00,000 (Rupees One Lakh only), exclusive of GST"
+        }
+      ],
+      "vendor_name": "MaintenancePlus Facility Services Pvt Ltd",
+      "amount_display": null,
+      "documents": [
+        {
+          "document_id": "doc_ct_mnt_003",
+          "document_type": "contract",
+          "filename": "doc_ct_mnt_003.pdf",
+          "vendor_name": "MaintenancePlus Facility Services Pvt Ltd"
+        }
+      ]
+    },
+    {
+      "organization_id": "org_acme",
+      "vendor_id": "v_marketinghub",
+      "category": "Deadline",
+      "type": "Renewal / notice deadline",
+      "risk_level": "Medium",
+      "verification_status": "Verified difference",
+      "description": "Renewal deadline: contract CT-MKT-002 auto-renews. The contractual notice deadline is 2027-01-01 (15 days from 2026-12-17). Send notice by 2027-01-01 via written notice.",
+      "contract_id": "ct_mkt_002",
+      "calculation": {
+        "inputs": {
+          "reference_date": "2027-01-31",
+          "reference_point": "expiry",
+          "notice_period_value": 30,
+          "notice_period_unit": "days",
+          "notice_period_day_type": "calendar",
+          "as_of_date": "2026-12-17",
+          "days_remaining": 15,
+          "reminder_offset_days": 14
+        },
+        "formula": "notice deadline = reference date − notice period",
+        "result_minor": null,
+        "assumptions": [
+          "Expiration date was derived from the term length; confirm it.",
+          "Notice period of 30 calendar days subtracted from 2027-01-31.",
+          "Internal reminder is 14 days before the contractual deadline (not the contractual date itself)."
+        ]
+      },
+      "amount_minor": null,
+      "currency": "INR",
+      "impact_bucket": null,
+      "rule_version": "2.0.0",
+      "notice_deadline": "2027-01-01",
+      "reminder_date": "2026-12-18",
+      "days_remaining": 15,
+      "notice_method": "written notice",
+      "commitment_value_minor": 5000000,
+      "finding_id": "fnd_639bff79f700b11d",
+      "lifecycle_status": "New",
+      "document_ids": [
+        "doc_ct_mkt_002"
+      ],
+      "evidence_ids": [
+        "ev_doc_ct_mkt_002_p1_vendor_legal_name_0",
+        "ev_doc_ct_mkt_002_p1_contract_reference_0",
+        "ev_doc_ct_mkt_002_p1_effective_date_0",
+        "ev_doc_ct_mkt_002_p1_term_months_0",
+        "ev_doc_ct_mkt_002_p1_billing_frequency_0",
+        "ev_doc_ct_mkt_002_p1_tax_treatment_0",
+        "ev_doc_ct_mkt_002_p1_payment_terms_0",
+        "ev_doc_ct_mkt_002_p1_auto_renewal_0",
+        "ev_doc_ct_mkt_002_p1_renewal_term_months_0",
+        "ev_doc_ct_mkt_002_p1_notice_period_0",
+        "ev_doc_ct_mkt_002_p1_notice_method_0",
+        "ev_doc_ct_mkt_002_p1_notice_clause_ambiguous_0",
+        "ev_doc_ct_mkt_002_p1_termination_0",
+        "ev_doc_ct_mkt_002_p1_comp_mkt_platform_0",
+        "ev_doc_ct_mkt_002_p1_comp_mkt_overage_0"
+      ],
+      "evidence_quotes": [
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_vendor_legal_name_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "MarketingHub Technologies LLP"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_contract_reference_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "Agreement Reference: CT-MKT-002"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_effective_date_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "effective from 01 February 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_term_months_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_billing_frequency_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "annual Platform subscription fee"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_tax_treatment_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "exclusive of GST"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_payment_terms_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "annually in advance"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_auto_renewal_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "shall automatically renew"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_renewal_term_months_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "further term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_notice_period_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "at least 30 days prior to the expiry"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_notice_method_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "written notice of non-renewal"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_notice_clause_ambiguous_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "at least 30 days prior to the expiry"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_termination_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "No lock-in or early termination fee applies"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_comp_mkt_platform_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "annual Platform subscription fee of Rs. 50,000 (Rupees Fifty Thousand only), exclusive of GST"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mkt_002_p1_comp_mkt_overage_0",
+          "document_id": "doc_ct_mkt_002",
+          "page": 1,
+          "quote": "Event overage shall be charged at Rs. 20 per event"
+        }
+      ],
+      "vendor_name": "MarketingHub Technologies LLP",
+      "amount_display": null,
+      "documents": [
+        {
+          "document_id": "doc_ct_mkt_002",
+          "document_type": "contract",
+          "filename": "doc_ct_mkt_002.pdf",
+          "vendor_name": "MarketingHub Technologies LLP"
+        }
+      ]
+    },
+    {
+      "organization_id": "org_acme",
+      "vendor_id": "v_abc",
+      "category": "Billing",
+      "type": "Not comparable item",
+      "risk_level": "Needs review",
+      "verification_status": "Not comparable",
+      "description": "Not comparable — manual review needed: invoice INV-ABC-2607 line \"Cloud hosting and managed services - July 2026\" could not be compared with contract CT-ABC-001. Currency mismatch: contract is INR, invoice is USD. Not comparable without an exchange rate.",
+      "contract_id": "ct_abc_001",
+      "invoice_id": "inv_abc_usd_2607",
+      "calculation": {
+        "inputs": {
+          "contract_component_amount_minor": 1000000,
+          "contract_component_frequency": "monthly",
+          "invoice_line_amount_minor": 15000,
+          "invoice_currency": "USD",
+          "contract_currency": "INR"
+        },
+        "formula": "not comparable — excluded from exposure and savings",
+        "result_minor": null,
+        "assumptions": []
+      },
+      "amount_minor": null,
+      "currency": "USD",
+      "impact_bucket": null,
+      "rule_version": "2.0.0",
+      "finding_id": "fnd_ae24f03b2fef5a5b",
+      "lifecycle_status": "New",
+      "document_ids": [
+        "doc_ct_abc_001",
+        "doc_inv_abc_usd_2607"
+      ],
+      "evidence_ids": [
+        "ev_doc_inv_abc_usd_2607_p1_line_abc_usd_2607_0",
+        "ev_doc_ct_abc_001_p1_comp_abc_hosting_0",
+        "ev_doc_inv_abc_usd_2607_p1_invoice_number_0",
+        "ev_doc_inv_abc_usd_2607_p1_vendor_0",
+        "ev_doc_inv_abc_usd_2607_p1_invoice_date_0",
+        "ev_doc_inv_abc_usd_2607_p1_billing_period_start_0",
+        "ev_doc_inv_abc_usd_2607_p1_billing_period_end_0",
+        "ev_doc_inv_abc_usd_2607_p1_due_date_0",
+        "ev_doc_inv_abc_usd_2607_p1_contract_reference_0",
+        "ev_doc_inv_abc_usd_2607_p1_currency_0",
+        "ev_doc_inv_abc_usd_2607_p1_tax_treatment_0",
+        "ev_doc_inv_abc_usd_2607_p1_subtotal_0",
+        "ev_doc_inv_abc_usd_2607_p1_tax_0",
+        "ev_doc_inv_abc_usd_2607_p1_total_0",
+        "ev_doc_ct_abc_001_p1_vendor_legal_name_0",
+        "ev_doc_ct_abc_001_p1_contract_reference_0",
+        "ev_doc_ct_abc_001_p1_effective_date_0",
+        "ev_doc_ct_abc_001_p1_term_months_0",
+        "ev_doc_ct_abc_001_p1_billing_frequency_0",
+        "ev_doc_ct_abc_001_p1_tax_treatment_0",
+        "ev_doc_ct_abc_001_p1_payment_terms_0",
+        "ev_doc_ct_abc_001_p1_auto_renewal_0",
+        "ev_doc_ct_abc_001_p1_notice_period_0",
+        "ev_doc_ct_abc_001_p1_notice_method_0",
+        "ev_doc_ct_abc_001_p1_notice_clause_ambiguous_0",
+        "ev_doc_ct_abc_001_p1_termination_0"
+      ],
+      "evidence_quotes": [
+        {
+          "evidence_id": "ev_doc_inv_abc_usd_2607_p1_line_abc_usd_2607_0",
+          "document_id": "doc_inv_abc_usd_2607",
+          "page": 1,
+          "quote": "Cloud hosting and managed services - July 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_comp_abc_hosting_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "monthly fee of Rs. 10,000 (Rupees Ten Thousand only), exclusive of applicable GST"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_usd_2607_p1_invoice_number_0",
+          "document_id": "doc_inv_abc_usd_2607",
+          "page": 1,
+          "quote": "Invoice Number: INV-ABC-2607"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_usd_2607_p1_vendor_0",
+          "document_id": "doc_inv_abc_usd_2607",
+          "page": 1,
+          "quote": "Vendor: ABC Cloud Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_usd_2607_p1_invoice_date_0",
+          "document_id": "doc_inv_abc_usd_2607",
+          "page": 1,
+          "quote": "Invoice Date: 31 July 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_usd_2607_p1_billing_period_start_0",
+          "document_id": "doc_inv_abc_usd_2607",
+          "page": 1,
+          "quote": "Billing Period: 01 July 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_usd_2607_p1_billing_period_end_0",
+          "document_id": "doc_inv_abc_usd_2607",
+          "page": 1,
+          "quote": "to 31 July 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_usd_2607_p1_due_date_0",
+          "document_id": "doc_inv_abc_usd_2607",
+          "page": 1,
+          "quote": "Due Date: 15 August 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_usd_2607_p1_contract_reference_0",
+          "document_id": "doc_inv_abc_usd_2607",
+          "page": 1,
+          "quote": "Contract Reference: CT-ABC-001"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_usd_2607_p1_currency_0",
+          "document_id": "doc_inv_abc_usd_2607",
+          "page": 1,
+          "quote": "Currency: USD"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_usd_2607_p1_tax_treatment_0",
+          "document_id": "doc_inv_abc_usd_2607",
+          "page": 1,
+          "quote": "GST: Not applicable"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_usd_2607_p1_subtotal_0",
+          "document_id": "doc_inv_abc_usd_2607",
+          "page": 1,
+          "quote": "Subtotal: USD 150.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_usd_2607_p1_tax_0",
+          "document_id": "doc_inv_abc_usd_2607",
+          "page": 1,
+          "quote": "GST: Not applicable (export invoice)"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_usd_2607_p1_total_0",
+          "document_id": "doc_inv_abc_usd_2607",
+          "page": 1,
+          "quote": "Total: USD 150.00"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_vendor_legal_name_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "ABC Cloud Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_contract_reference_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "Agreement Reference: CT-ABC-001"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_effective_date_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "effective from 01 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_term_months_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_billing_frequency_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "monthly fee of Rs."
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_tax_treatment_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "exclusive of applicable GST"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_payment_terms_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "within 15 days of invoice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_auto_renewal_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "does not renew automatically"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_notice_period_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "30 days' prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_notice_method_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_notice_clause_ambiguous_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "30 days' prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_termination_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "no lock-in period and no early termination fee applies"
+        }
+      ],
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "amount_display": null,
+      "documents": [
+        {
+          "document_id": "doc_ct_abc_001",
+          "document_type": "contract",
+          "filename": "doc_ct_abc_001.pdf",
+          "vendor_name": "ABC Cloud Services Pvt Ltd"
+        },
+        {
+          "document_id": "doc_inv_abc_usd_2607",
+          "document_type": "invoice",
+          "filename": "doc_inv_abc_usd_2607.pdf",
+          "vendor_name": "ABC Cloud Services Pvt Ltd"
+        }
+      ]
+    },
+    {
+      "organization_id": "org_acme",
+      "vendor_id": "v_officepro",
+      "category": "Billing",
+      "type": "Potential duplicate invoice",
+      "risk_level": "High",
+      "verification_status": "Potential",
+      "description": "Potential duplicate invoice: INV-1001 appears twice on different files with the same vendor, billing period and total of ₹9,440. Needs verification before payment.",
+      "invoice_id": "inv_office_1001b",
+      "related_invoice_ids": [
+        "inv_office_1001a",
+        "inv_office_1001b"
+      ],
+      "calculation": {
+        "inputs": {
+          "invoice_number_a": "INV-1001",
+          "invoice_number_b": "INV-1001",
+          "total_minor": 944000,
+          "period_start": "2026-04-01",
+          "period_end": "2026-04-30",
+          "payment_status": "paid"
+        },
+        "formula": "same vendor + same invoice number + same total + same billing period, different file",
+        "result_minor": 944000,
+        "assumptions": [
+          "Potential — both documents must be shown to the user for verification.",
+          "A byte-identical re-upload (same SHA-256) is deduplicated at upload and never reaches this rule.",
+          "Invoice is marked paid → duplicate total counted as Recoverable."
+        ]
+      },
+      "amount_minor": 944000,
+      "currency": "INR",
+      "impact_bucket": "Recoverable",
+      "rule_version": "2.0.0",
+      "finding_id": "fnd_b0fb17788e391717",
+      "lifecycle_status": "New",
+      "document_ids": [
+        "doc_inv_office_1001a",
+        "doc_inv_office_1001b"
+      ],
+      "evidence_ids": [
+        "ev_doc_inv_office_1001a_p1_invoice_number_0",
+        "ev_doc_inv_office_1001a_p1_vendor_0",
+        "ev_doc_inv_office_1001a_p1_invoice_date_0",
+        "ev_doc_inv_office_1001a_p1_billing_period_start_0",
+        "ev_doc_inv_office_1001a_p1_billing_period_end_0",
+        "ev_doc_inv_office_1001a_p1_due_date_0",
+        "ev_doc_inv_office_1001a_p1_contract_reference_0",
+        "ev_doc_inv_office_1001a_p1_currency_0",
+        "ev_doc_inv_office_1001a_p1_tax_treatment_0",
+        "ev_doc_inv_office_1001a_p1_subtotal_0",
+        "ev_doc_inv_office_1001a_p1_tax_0",
+        "ev_doc_inv_office_1001a_p1_total_0",
+        "ev_doc_inv_office_1001a_p1_line_office_1001_0",
+        "ev_doc_inv_office_1001b_p1_invoice_number_0",
+        "ev_doc_inv_office_1001b_p1_vendor_0",
+        "ev_doc_inv_office_1001b_p1_invoice_date_0",
+        "ev_doc_inv_office_1001b_p1_billing_period_start_0",
+        "ev_doc_inv_office_1001b_p1_billing_period_end_0",
+        "ev_doc_inv_office_1001b_p1_due_date_0",
+        "ev_doc_inv_office_1001b_p1_contract_reference_0",
+        "ev_doc_inv_office_1001b_p1_currency_0",
+        "ev_doc_inv_office_1001b_p1_tax_treatment_0",
+        "ev_doc_inv_office_1001b_p1_subtotal_0",
+        "ev_doc_inv_office_1001b_p1_tax_0",
+        "ev_doc_inv_office_1001b_p1_total_0",
+        "ev_doc_inv_office_1001b_p1_line_office_1001_b_0"
+      ],
+      "evidence_quotes": [
+        {
+          "evidence_id": "ev_doc_inv_office_1001a_p1_invoice_number_0",
+          "document_id": "doc_inv_office_1001a",
+          "page": 1,
+          "quote": "Invoice Number: INV-1001"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001a_p1_vendor_0",
+          "document_id": "doc_inv_office_1001a",
+          "page": 1,
+          "quote": "Vendor: OfficePro Solutions Private Limited"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001a_p1_invoice_date_0",
+          "document_id": "doc_inv_office_1001a",
+          "page": 1,
+          "quote": "Invoice Date: 30 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001a_p1_billing_period_start_0",
+          "document_id": "doc_inv_office_1001a",
+          "page": 1,
+          "quote": "Billing Period: 01 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001a_p1_billing_period_end_0",
+          "document_id": "doc_inv_office_1001a",
+          "page": 1,
+          "quote": "to 30 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001a_p1_due_date_0",
+          "document_id": "doc_inv_office_1001a",
+          "page": 1,
+          "quote": "Due Date: 15 May 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001a_p1_contract_reference_0",
+          "document_id": "doc_inv_office_1001a",
+          "page": 1,
+          "quote": "Contract Reference: CT-OFF-004"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001a_p1_currency_0",
+          "document_id": "doc_inv_office_1001a",
+          "page": 1,
+          "quote": "Currency: INR"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001a_p1_tax_treatment_0",
+          "document_id": "doc_inv_office_1001a",
+          "page": 1,
+          "quote": "GST @ "
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001a_p1_subtotal_0",
+          "document_id": "doc_inv_office_1001a",
+          "page": 1,
+          "quote": "Subtotal: Rs. 8,000.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001a_p1_tax_0",
+          "document_id": "doc_inv_office_1001a",
+          "page": 1,
+          "quote": "GST @ 18%: Rs. 1,440.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001a_p1_total_0",
+          "document_id": "doc_inv_office_1001a",
+          "page": 1,
+          "quote": "Total: Rs. 9,440.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001a_p1_line_office_1001_0",
+          "document_id": "doc_inv_office_1001a",
+          "page": 1,
+          "quote": "Business process outsourcing retainer - April 2026 instalment"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001b_p1_invoice_number_0",
+          "document_id": "doc_inv_office_1001b",
+          "page": 1,
+          "quote": "Invoice Number: INV-1001"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001b_p1_vendor_0",
+          "document_id": "doc_inv_office_1001b",
+          "page": 1,
+          "quote": "Vendor: OfficePro Solutions Private Limited"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001b_p1_invoice_date_0",
+          "document_id": "doc_inv_office_1001b",
+          "page": 1,
+          "quote": "Invoice Date: 30 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001b_p1_billing_period_start_0",
+          "document_id": "doc_inv_office_1001b",
+          "page": 1,
+          "quote": "Billing Period: 01 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001b_p1_billing_period_end_0",
+          "document_id": "doc_inv_office_1001b",
+          "page": 1,
+          "quote": "to 30 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001b_p1_due_date_0",
+          "document_id": "doc_inv_office_1001b",
+          "page": 1,
+          "quote": "Due Date: 15 May 2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001b_p1_contract_reference_0",
+          "document_id": "doc_inv_office_1001b",
+          "page": 1,
+          "quote": "Contract Reference: CT-OFF-004"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001b_p1_currency_0",
+          "document_id": "doc_inv_office_1001b",
+          "page": 1,
+          "quote": "Currency: INR"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001b_p1_tax_treatment_0",
+          "document_id": "doc_inv_office_1001b",
+          "page": 1,
+          "quote": "GST @ "
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001b_p1_subtotal_0",
+          "document_id": "doc_inv_office_1001b",
+          "page": 1,
+          "quote": "Subtotal: Rs. 8,000.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001b_p1_tax_0",
+          "document_id": "doc_inv_office_1001b",
+          "page": 1,
+          "quote": "GST @ 18%: Rs. 1,440.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001b_p1_total_0",
+          "document_id": "doc_inv_office_1001b",
+          "page": 1,
+          "quote": "Total: Rs. 9,440.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_office_1001b_p1_line_office_1001_b_0",
+          "document_id": "doc_inv_office_1001b",
+          "page": 1,
+          "quote": "Business process outsourcing retainer - April 2026 instalment"
+        }
+      ],
+      "vendor_name": "OfficePro Solutions Private Limited",
+      "amount_display": "₹9,440",
+      "documents": [
+        {
+          "document_id": "doc_inv_office_1001a",
+          "document_type": "invoice",
+          "filename": "doc_inv_office_1001a.pdf",
+          "vendor_name": "OfficePro Solutions Private Limited"
+        },
+        {
+          "document_id": "doc_inv_office_1001b",
+          "document_type": "invoice",
+          "filename": "doc_inv_office_1001b.pdf",
+          "vendor_name": "OfficePro Solutions Private Limited"
+        }
+      ]
+    },
+    {
+      "organization_id": "org_acme",
+      "vendor_id": "v_maintenanceplus",
+      "category": "Billing",
+      "type": "Escalation variance",
+      "risk_level": "Medium",
+      "verification_status": "Potential",
+      "description": "Escalation variance: renewal notice rn_mnt_001 states a new price of ₹1,20,000 for contract year 2, ₹8,000 above the expected ₹1,12,000 under the compounding escalation clause (12% on ₹1,00,000). Needs verification.",
+      "contract_id": "ct_mnt_003",
+      "notice_id": "rn_mnt_001",
+      "calculation": {
+        "inputs": {
+          "base_annual_amount_minor": 10000000,
+          "rate_percent": "12",
+          "contract_year": 2,
+          "escalation_mode": "compounding",
+          "expected_price_minor": 11200000,
+          "expected_compounding_minor": 11200000,
+          "expected_linear_minor": 11200000,
+          "stated_new_price_minor": 12000000
+        },
+        "formula": "base × (1 + rate)^(n − 1)",
+        "result_minor": 800000,
+        "assumptions": [
+          "Escalation clause specifies compounding annually.",
+          "Renewal-notice price is not yet invoiced → variance counted as Avoidable until billed.",
+          "Contract year 2 derived from effective date 2026-04-01 to renewal date 2027-04-01."
+        ]
+      },
+      "amount_minor": 800000,
+      "currency": "INR",
+      "impact_bucket": "Avoidable",
+      "rule_version": "2.0.0",
+      "finding_id": "fnd_b414e11ed1795aed",
+      "lifecycle_status": "New",
+      "document_ids": [
+        "doc_ct_mnt_003",
+        "doc_rn_mnt_001"
+      ],
+      "evidence_ids": [
+        "ev_doc_ct_mnt_003_p1_vendor_legal_name_0",
+        "ev_doc_ct_mnt_003_p1_contract_reference_0",
+        "ev_doc_ct_mnt_003_p1_effective_date_0",
+        "ev_doc_ct_mnt_003_p1_term_months_0",
+        "ev_doc_ct_mnt_003_p1_billing_frequency_0",
+        "ev_doc_ct_mnt_003_p1_tax_treatment_0",
+        "ev_doc_ct_mnt_003_p1_payment_terms_0",
+        "ev_doc_ct_mnt_003_p1_auto_renewal_0",
+        "ev_doc_ct_mnt_003_p1_renewal_term_months_0",
+        "ev_doc_ct_mnt_003_p1_notice_period_0",
+        "ev_doc_ct_mnt_003_p1_notice_method_0",
+        "ev_doc_ct_mnt_003_p1_notice_clause_ambiguous_0",
+        "ev_doc_ct_mnt_003_p1_escalation_0",
+        "ev_doc_ct_mnt_003_p1_termination_0",
+        "ev_doc_ct_mnt_003_p1_comp_mnt_retainer_0",
+        "ev_doc_rn_mnt_001_p1_vendor_0",
+        "ev_doc_rn_mnt_001_p1_referenced_contract_0",
+        "ev_doc_rn_mnt_001_p1_renewal_date_0",
+        "ev_doc_rn_mnt_001_p1_new_term_months_0",
+        "ev_doc_rn_mnt_001_p1_new_price_minor_0",
+        "ev_doc_rn_mnt_001_p1_currency_0",
+        "ev_doc_rn_mnt_001_p1_notice_date_0",
+        "ev_doc_rn_mnt_001_p1_response_deadline_0",
+        "ev_doc_rn_mnt_001_p1_cancellation_instructions_0"
+      ],
+      "evidence_quotes": [
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_vendor_legal_name_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "MaintenancePlus Facility Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_contract_reference_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "Agreement Reference: CT-MNT-003"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_effective_date_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "effective from 01 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_term_months_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_billing_frequency_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "annual maintenance retainer of Rs."
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_tax_treatment_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "exclusive of GST"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_payment_terms_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "annually in advance"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_auto_renewal_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "shall automatically renew"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_renewal_term_months_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "further term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_notice_period_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "at least 60 days prior to expiry"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_notice_method_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "written notice of non-renewal"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_notice_clause_ambiguous_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "at least 60 days prior to expiry"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_escalation_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "annual fee shall increase by 12% on a compounding basis on each renewal"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_termination_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "No lock-in applies and no early termination fee is payable"
+        },
+        {
+          "evidence_id": "ev_doc_ct_mnt_003_p1_comp_mnt_retainer_0",
+          "document_id": "doc_ct_mnt_003",
+          "page": 1,
+          "quote": "annual maintenance retainer of Rs. 1,00,000 (Rupees One Lakh only), exclusive of GST"
+        },
+        {
+          "evidence_id": "ev_doc_rn_mnt_001_p1_vendor_0",
+          "document_id": "doc_rn_mnt_001",
+          "page": 1,
+          "quote": "From: MaintenancePlus Facility Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_rn_mnt_001_p1_referenced_contract_0",
+          "document_id": "doc_rn_mnt_001",
+          "page": 1,
+          "quote": "Referenced Contract: CT-MNT-003"
+        },
+        {
+          "evidence_id": "ev_doc_rn_mnt_001_p1_renewal_date_0",
+          "document_id": "doc_rn_mnt_001",
+          "page": 1,
+          "quote": "Renewal Date: 01 April 2027"
+        },
+        {
+          "evidence_id": "ev_doc_rn_mnt_001_p1_new_term_months_0",
+          "document_id": "doc_rn_mnt_001",
+          "page": 1,
+          "quote": "New Term: 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_rn_mnt_001_p1_new_price_minor_0",
+          "document_id": "doc_rn_mnt_001",
+          "page": 1,
+          "quote": "New Price: Rs. 1,20,000.00 per year"
+        },
+        {
+          "evidence_id": "ev_doc_rn_mnt_001_p1_currency_0",
+          "document_id": "doc_rn_mnt_001",
+          "page": 1,
+          "quote": "Rs. 1,20,000.00 per year"
+        },
+        {
+          "evidence_id": "ev_doc_rn_mnt_001_p1_notice_date_0",
+          "document_id": "doc_rn_mnt_001",
+          "page": 1,
+          "quote": "Date of Notice: 01 December 2026"
+        },
+        {
+          "evidence_id": "ev_doc_rn_mnt_001_p1_response_deadline_0",
+          "document_id": "doc_rn_mnt_001",
+          "page": 1,
+          "quote": "Response Deadline: 30 January 2027"
+        },
+        {
+          "evidence_id": "ev_doc_rn_mnt_001_p1_cancellation_instructions_0",
+          "document_id": "doc_rn_mnt_001",
+          "page": 1,
+          "quote": "Send written notice of non-renewal at least 60 days prior to expiry."
+        }
+      ],
+      "vendor_name": "MaintenancePlus Facility Services Pvt Ltd",
+      "amount_display": "₹8,000",
+      "documents": [
+        {
+          "document_id": "doc_ct_mnt_003",
+          "document_type": "contract",
+          "filename": "doc_ct_mnt_003.pdf",
+          "vendor_name": "MaintenancePlus Facility Services Pvt Ltd"
+        },
+        {
+          "document_id": "doc_rn_mnt_001",
+          "document_type": "renewal_notice",
+          "filename": "doc_rn_mnt_001.pdf",
+          "vendor_name": "MaintenancePlus Facility Services Pvt Ltd"
+        }
+      ]
+    },
+    {
+      "organization_id": "org_acme",
+      "vendor_id": "v_abc",
+      "category": "Billing",
+      "type": "Billing discrepancy",
+      "risk_level": "High",
+      "verification_status": "Verified difference",
+      "description": "Potential discrepancy: invoice INV-ABC-2606 bills ₹14,000 for \"Cloud hosting and managed services\", ₹4,000 above the contract text we extracted (₹10,000 per monthly). Needs verification. Tax effect at the invoice rate: ₹720; total difference including tax: ₹4,720.",
+      "contract_id": "ct_abc_001",
+      "invoice_id": "inv_abc_2606",
+      "calculation": {
+        "inputs": {
+          "contract_amount_minor": 1000000,
+          "contract_frequency": "monthly",
+          "expected_for_invoice_period_minor": 1000000,
+          "invoice_line_amount_minor": 1400000,
+          "invoice_frequency": "monthly",
+          "invoice_subtotal_minor": 1400000,
+          "invoice_tax_minor": 252000,
+          "comparison_basis": "pre-tax",
+          "cumulative_overbilled_minor": 1200000
+        },
+        "formula": "invoiced pre-tax amount − contractual amount normalized to billing period",
+        "result_minor": 400000,
+        "assumptions": [
+          "Tax effect of the difference is computed at the invoice effective tax rate (tax ÷ subtotal) and shown separately."
+        ]
+      },
+      "amount_minor": 400000,
+      "currency": "INR",
+      "impact_bucket": "Recoverable",
+      "run_rate_annual_minor": 4800000,
+      "run_rate_key": "ct_abc_001::comp_abc_hosting",
+      "rule_version": "2.0.0",
+      "finding_id": "fnd_bd8de2fad60ae866",
+      "lifecycle_status": "New",
+      "document_ids": [
+        "doc_ct_abc_001",
+        "doc_inv_abc_2606"
+      ],
+      "evidence_ids": [
+        "ev_doc_inv_abc_2606_p1_line_abc_2606_0",
+        "ev_doc_ct_abc_001_p1_comp_abc_hosting_0",
+        "ev_doc_inv_abc_2606_p1_invoice_number_0",
+        "ev_doc_inv_abc_2606_p1_vendor_0",
+        "ev_doc_inv_abc_2606_p1_invoice_date_0",
+        "ev_doc_inv_abc_2606_p1_billing_period_start_0",
+        "ev_doc_inv_abc_2606_p1_billing_period_end_0",
+        "ev_doc_inv_abc_2606_p1_due_date_0",
+        "ev_doc_inv_abc_2606_p1_contract_reference_0",
+        "ev_doc_inv_abc_2606_p1_currency_0",
+        "ev_doc_inv_abc_2606_p1_tax_treatment_0",
+        "ev_doc_inv_abc_2606_p1_subtotal_0",
+        "ev_doc_inv_abc_2606_p1_tax_0",
+        "ev_doc_inv_abc_2606_p1_total_0",
+        "ev_doc_ct_abc_001_p1_vendor_legal_name_0",
+        "ev_doc_ct_abc_001_p1_contract_reference_0",
+        "ev_doc_ct_abc_001_p1_effective_date_0",
+        "ev_doc_ct_abc_001_p1_term_months_0",
+        "ev_doc_ct_abc_001_p1_billing_frequency_0",
+        "ev_doc_ct_abc_001_p1_tax_treatment_0",
+        "ev_doc_ct_abc_001_p1_payment_terms_0",
+        "ev_doc_ct_abc_001_p1_auto_renewal_0",
+        "ev_doc_ct_abc_001_p1_notice_period_0",
+        "ev_doc_ct_abc_001_p1_notice_method_0",
+        "ev_doc_ct_abc_001_p1_notice_clause_ambiguous_0",
+        "ev_doc_ct_abc_001_p1_termination_0"
+      ],
+      "evidence_quotes": [
+        {
+          "evidence_id": "ev_doc_inv_abc_2606_p1_line_abc_2606_0",
+          "document_id": "doc_inv_abc_2606",
+          "page": 1,
+          "quote": "Cloud hosting and managed services (June 2026)"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_comp_abc_hosting_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "monthly fee of Rs. 10,000 (Rupees Ten Thousand only), exclusive of applicable GST"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2606_p1_invoice_number_0",
+          "document_id": "doc_inv_abc_2606",
+          "page": 1,
+          "quote": "Invoice No.: INV-ABC-2606"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2606_p1_vendor_0",
+          "document_id": "doc_inv_abc_2606",
+          "page": 1,
+          "quote": "Vendor: ABC Cloud Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2606_p1_invoice_date_0",
+          "document_id": "doc_inv_abc_2606",
+          "page": 1,
+          "quote": "Date: 30/06/2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2606_p1_billing_period_start_0",
+          "document_id": "doc_inv_abc_2606",
+          "page": 1,
+          "quote": "Billing Period: 01/06/2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2606_p1_billing_period_end_0",
+          "document_id": "doc_inv_abc_2606",
+          "page": 1,
+          "quote": "- 30/06/2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2606_p1_due_date_0",
+          "document_id": "doc_inv_abc_2606",
+          "page": 1,
+          "quote": "Due Date: 15/07/2026"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2606_p1_contract_reference_0",
+          "document_id": "doc_inv_abc_2606",
+          "page": 1,
+          "quote": "Contract Ref: CT-ABC-001"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2606_p1_currency_0",
+          "document_id": "doc_inv_abc_2606",
+          "page": 1,
+          "quote": "Currency: INR"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2606_p1_tax_treatment_0",
+          "document_id": "doc_inv_abc_2606",
+          "page": 1,
+          "quote": "GST @ "
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2606_p1_subtotal_0",
+          "document_id": "doc_inv_abc_2606",
+          "page": 1,
+          "quote": "Subtotal: Rs. 14,000.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2606_p1_tax_0",
+          "document_id": "doc_inv_abc_2606",
+          "page": 1,
+          "quote": "CGST @ 9%: Rs. 1,260.00"
+        },
+        {
+          "evidence_id": "ev_doc_inv_abc_2606_p1_total_0",
+          "document_id": "doc_inv_abc_2606",
+          "page": 1,
+          "quote": "Total: Rs. 16,520.00"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_vendor_legal_name_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "ABC Cloud Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_contract_reference_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "Agreement Reference: CT-ABC-001"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_effective_date_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "effective from 01 April 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_term_months_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_billing_frequency_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "monthly fee of Rs."
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_tax_treatment_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "exclusive of applicable GST"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_payment_terms_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "within 15 days of invoice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_auto_renewal_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "does not renew automatically"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_notice_period_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "30 days' prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_notice_method_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_notice_clause_ambiguous_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "30 days' prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_abc_001_p1_termination_0",
+          "document_id": "doc_ct_abc_001",
+          "page": 1,
+          "quote": "no lock-in period and no early termination fee applies"
+        }
+      ],
+      "vendor_name": "ABC Cloud Services Pvt Ltd",
+      "amount_display": "₹4,000",
+      "documents": [
+        {
+          "document_id": "doc_ct_abc_001",
+          "document_type": "contract",
+          "filename": "doc_ct_abc_001.pdf",
+          "vendor_name": "ABC Cloud Services Pvt Ltd"
+        },
+        {
+          "document_id": "doc_inv_abc_2606",
+          "document_type": "invoice",
+          "filename": "doc_inv_abc_2606.pdf",
+          "vendor_name": "ABC Cloud Services Pvt Ltd"
+        }
+      ]
+    },
+    {
+      "organization_id": "org_acme",
+      "vendor_id": "v_securenet",
+      "category": "Data quality",
+      "type": "Missing or conflicting terms",
+      "risk_level": "Low",
+      "verification_status": "Needs review",
+      "description": "Notice terms for contract CT-AMB-006 cannot be determined reliably (ambiguous or missing notice clause). Verify manually — no definitive deadline is shown.",
+      "contract_id": "ct_amb_006",
+      "calculation": {
+        "inputs": {
+          "expiration_date": "2027-09-30",
+          "notice_period_value": "",
+          "notice_period_unit": ""
+        },
+        "formula": "notice deadline not computed — clause ambiguous or incomplete",
+        "result_minor": null,
+        "assumptions": [
+          "Expiration date was derived from the term length; confirm it.",
+          "Notice wording is ambiguous — verify the required notice period manually before relying on any date."
+        ]
+      },
+      "amount_minor": null,
+      "currency": "INR",
+      "impact_bucket": null,
+      "rule_version": "2.0.0",
+      "finding_id": "fnd_e3819112dd3538ed",
+      "lifecycle_status": "New",
+      "document_ids": [
+        "doc_ct_amb_006"
+      ],
+      "evidence_ids": [
+        "ev_doc_ct_amb_006_p1_vendor_legal_name_0",
+        "ev_doc_ct_amb_006_p1_contract_reference_0",
+        "ev_doc_ct_amb_006_p1_effective_date_0",
+        "ev_doc_ct_amb_006_p1_term_months_0",
+        "ev_doc_ct_amb_006_p1_billing_frequency_0",
+        "ev_doc_ct_amb_006_p1_tax_treatment_0",
+        "ev_doc_ct_amb_006_p1_auto_renewal_0",
+        "ev_doc_ct_amb_006_p1_renewal_term_months_0",
+        "ev_doc_ct_amb_006_p1_notice_period_0",
+        "ev_doc_ct_amb_006_p1_notice_method_0",
+        "ev_doc_ct_amb_006_p1_notice_clause_ambiguous_0",
+        "ev_doc_ct_amb_006_p1_termination_0",
+        "ev_doc_ct_amb_006_p1_comp_amb_fw_0"
+      ],
+      "evidence_quotes": [
+        {
+          "evidence_id": "ev_doc_ct_amb_006_p1_vendor_legal_name_0",
+          "document_id": "doc_ct_amb_006",
+          "page": 1,
+          "quote": "SecureNet Internet Services Pvt Ltd"
+        },
+        {
+          "evidence_id": "ev_doc_ct_amb_006_p1_contract_reference_0",
+          "document_id": "doc_ct_amb_006",
+          "page": 1,
+          "quote": "Agreement Reference: CT-AMB-006"
+        },
+        {
+          "evidence_id": "ev_doc_ct_amb_006_p1_effective_date_0",
+          "document_id": "doc_ct_amb_006",
+          "page": 1,
+          "quote": "effective from 01 October 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_amb_006_p1_term_months_0",
+          "document_id": "doc_ct_amb_006",
+          "page": 1,
+          "quote": "term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_amb_006_p1_billing_frequency_0",
+          "document_id": "doc_ct_amb_006",
+          "page": 1,
+          "quote": "monthly fee of Rs."
+        },
+        {
+          "evidence_id": "ev_doc_ct_amb_006_p1_tax_treatment_0",
+          "document_id": "doc_ct_amb_006",
+          "page": 1,
+          "quote": "exclusive of GST"
+        },
+        {
+          "evidence_id": "ev_doc_ct_amb_006_p1_auto_renewal_0",
+          "document_id": "doc_ct_amb_006",
+          "page": 1,
+          "quote": "shall renew for a further term"
+        },
+        {
+          "evidence_id": "ev_doc_ct_amb_006_p1_renewal_term_months_0",
+          "document_id": "doc_ct_amb_006",
+          "page": 1,
+          "quote": "further term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_amb_006_p1_notice_period_0",
+          "document_id": "doc_ct_amb_006",
+          "page": 1,
+          "quote": "reasonable prior written notice of non-renewal before the renewal date"
+        },
+        {
+          "evidence_id": "ev_doc_ct_amb_006_p1_notice_method_0",
+          "document_id": "doc_ct_amb_006",
+          "page": 1,
+          "quote": "prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_amb_006_p1_notice_clause_ambiguous_0",
+          "document_id": "doc_ct_amb_006",
+          "page": 1,
+          "quote": "reasonable prior written notice of non-renewal before the renewal date"
+        },
+        {
+          "evidence_id": "ev_doc_ct_amb_006_p1_termination_0",
+          "document_id": "doc_ct_amb_006",
+          "page": 1,
+          "quote": "No lock-in applies and no early termination fee is payable"
+        },
+        {
+          "evidence_id": "ev_doc_ct_amb_006_p1_comp_amb_fw_0",
+          "document_id": "doc_ct_amb_006",
+          "page": 1,
+          "quote": "monthly fee of Rs. 8,000 (Rupees Eight Thousand only), exclusive of GST"
+        }
+      ],
+      "vendor_name": "SecureNet Internet Services Pvt Ltd",
+      "amount_display": null,
+      "documents": [
+        {
+          "document_id": "doc_ct_amb_006",
+          "document_type": "contract",
+          "filename": "doc_ct_amb_006.pdf",
+          "vendor_name": "SecureNet Internet Services Pvt Ltd"
+        }
+      ]
+    },
+    {
+      "organization_id": "org_acme",
+      "vendor_id": "v_greenleaf",
+      "category": "Insight",
+      "type": "Escalation clause (forecast)",
+      "risk_level": "Informational",
+      "verification_status": "Informational",
+      "description": "Escalation clause insight: contract CT-GRN-008 allows a fixed 5% annual increase. Expected year-2 price: ₹25,200 if compounding; a clause alone is not leakage and becomes a finding only if an invoice or renewal notice deviates.",
+      "contract_id": "ct_grn_008",
+      "calculation": {
+        "inputs": {
+          "base_annual_amount_minor": 2400000,
+          "rate_percent": "5",
+          "contract_year": 2,
+          "expected_compounding_minor": 2520000,
+          "expected_linear_minor": 2520000
+        },
+        "formula": "base × (1 + rate)^(n−1) [compounding] / base × (1 + rate × (n−1)) [linear]",
+        "result_minor": null,
+        "assumptions": [
+          "Clause specifies compounding annually."
+        ]
+      },
+      "amount_minor": null,
+      "currency": "INR",
+      "impact_bucket": null,
+      "rule_version": "2.0.0",
+      "finding_id": "fnd_f6e962440a86d5be",
+      "lifecycle_status": "New",
+      "document_ids": [
+        "doc_ct_grn_008"
+      ],
+      "evidence_ids": [
+        "ev_doc_ct_grn_008_p1_vendor_legal_name_0",
+        "ev_doc_ct_grn_008_p1_contract_reference_0",
+        "ev_doc_ct_grn_008_p1_effective_date_0",
+        "ev_doc_ct_grn_008_p1_term_months_0",
+        "ev_doc_ct_grn_008_p1_billing_frequency_0",
+        "ev_doc_ct_grn_008_p1_tax_treatment_0",
+        "ev_doc_ct_grn_008_p1_auto_renewal_0",
+        "ev_doc_ct_grn_008_p1_notice_period_0",
+        "ev_doc_ct_grn_008_p1_notice_method_0",
+        "ev_doc_ct_grn_008_p1_notice_clause_ambiguous_0",
+        "ev_doc_ct_grn_008_p1_escalation_0",
+        "ev_doc_ct_grn_008_p1_comp_grn_annual_0"
+      ],
+      "evidence_quotes": [
+        {
+          "evidence_id": "ev_doc_ct_grn_008_p1_vendor_legal_name_0",
+          "document_id": "doc_ct_grn_008",
+          "page": 1,
+          "quote": "GreenLeaf Stationery LLP"
+        },
+        {
+          "evidence_id": "ev_doc_ct_grn_008_p1_contract_reference_0",
+          "document_id": "doc_ct_grn_008",
+          "page": 1,
+          "quote": "Agreement Reference: CT-GRN-008"
+        },
+        {
+          "evidence_id": "ev_doc_ct_grn_008_p1_effective_date_0",
+          "document_id": "doc_ct_grn_008",
+          "page": 1,
+          "quote": "effective from 01 June 2026"
+        },
+        {
+          "evidence_id": "ev_doc_ct_grn_008_p1_term_months_0",
+          "document_id": "doc_ct_grn_008",
+          "page": 1,
+          "quote": "term of 12 months"
+        },
+        {
+          "evidence_id": "ev_doc_ct_grn_008_p1_billing_frequency_0",
+          "document_id": "doc_ct_grn_008",
+          "page": 1,
+          "quote": "annual plan fee"
+        },
+        {
+          "evidence_id": "ev_doc_ct_grn_008_p1_tax_treatment_0",
+          "document_id": "doc_ct_grn_008",
+          "page": 1,
+          "quote": "exclusive of GST"
+        },
+        {
+          "evidence_id": "ev_doc_ct_grn_008_p1_auto_renewal_0",
+          "document_id": "doc_ct_grn_008",
+          "page": 1,
+          "quote": "does not renew automatically"
+        },
+        {
+          "evidence_id": "ev_doc_ct_grn_008_p1_notice_period_0",
+          "document_id": "doc_ct_grn_008",
+          "page": 1,
+          "quote": "30 days' prior written notice of non-renewal before expiry"
+        },
+        {
+          "evidence_id": "ev_doc_ct_grn_008_p1_notice_method_0",
+          "document_id": "doc_ct_grn_008",
+          "page": 1,
+          "quote": "prior written notice"
+        },
+        {
+          "evidence_id": "ev_doc_ct_grn_008_p1_notice_clause_ambiguous_0",
+          "document_id": "doc_ct_grn_008",
+          "page": 1,
+          "quote": "30 days' prior written notice of non-renewal before expiry"
+        },
+        {
+          "evidence_id": "ev_doc_ct_grn_008_p1_escalation_0",
+          "document_id": "doc_ct_grn_008",
+          "page": 1,
+          "quote": "annual plan fee shall increase by 5% on a compounding basis on each renewal"
+        },
+        {
+          "evidence_id": "ev_doc_ct_grn_008_p1_comp_grn_annual_0",
+          "document_id": "doc_ct_grn_008",
+          "page": 1,
+          "quote": "annual plan fee of Rs. 24,000 (Rupees Twenty Four Thousand only), exclusive of GST"
+        }
+      ],
+      "vendor_name": "GreenLeaf Stationery LLP",
+      "amount_display": null,
+      "documents": [
+        {
+          "document_id": "doc_ct_grn_008",
+          "document_type": "contract",
+          "filename": "doc_ct_grn_008.pdf",
+          "vendor_name": "GreenLeaf Stationery LLP"
+        }
+      ]
+    }
+  ],
+  "dashboard": {
+    "as_of": "2026-12-17",
+    "headline": {
+      "potential_savings_minor": 2944000,
+      "buckets": {
+        "Recoverable": 2144000,
+        "Avoidable": 800000,
+        "Run-rate": 4800000,
+        "Commitment at risk": 0
+      },
+      "renewal_commitments_90d_minor": 15000000,
+      "notice_deadlines_next_30_days": 1,
+      "open_findings_by_risk": {
+        "High": 4,
+        "Medium": 3,
+        "Low": 1,
+        "Needs review": 2
+      }
+    },
+    "impact": {
+      "currency": "INR",
+      "recoverable_minor": 2144000,
+      "avoidable_minor": 800000,
+      "commitment_at_risk_minor": 0,
+      "potential_savings_minor": 2944000,
+      "run_rate_annual_minor": 4800000,
+      "renewal_commitments_90d_minor": 15000000,
+      "buckets": {
+        "Recoverable": 2144000,
+        "Avoidable": 800000,
+        "Run-rate": 4800000,
+        "Commitment at risk": 0
+      },
+      "counts": {
+        "findings_counted": 5,
+        "excluded_not_comparable": 2,
+        "excluded_informational": 3
+      }
+    },
+    "needs_attention": [
+      {
+        "finding_id": "fnd_b0fb17788e391717",
+        "type": "Potential duplicate invoice",
+        "risk_level": "High",
+        "verification_status": "Potential",
+        "amount_minor": 944000,
+        "amount_display": "₹9,440",
+        "vendor_name": "OfficePro Solutions Private Limited",
+        "notice_deadline": null,
+        "days_remaining": null
+      },
+      {
+        "finding_id": "fnd_339458ae4c322068",
+        "type": "Billing discrepancy",
+        "risk_level": "High",
+        "verification_status": "Verified difference",
+        "amount_minor": 400000,
+        "amount_display": "₹4,000",
+        "vendor_name": "ABC Cloud Services Pvt Ltd",
+        "notice_deadline": null,
+        "days_remaining": null
+      },
+      {
+        "finding_id": "fnd_388db0415b0bcb62",
+        "type": "Billing discrepancy",
+        "risk_level": "High",
+        "verification_status": "Verified difference",
+        "amount_minor": 400000,
+        "amount_display": "₹4,000",
+        "vendor_name": "ABC Cloud Services Pvt Ltd",
+        "notice_deadline": null,
+        "days_remaining": null
+      },
+      {
+        "finding_id": "fnd_bd8de2fad60ae866",
+        "type": "Billing discrepancy",
+        "risk_level": "High",
+        "verification_status": "Verified difference",
+        "amount_minor": 400000,
+        "amount_display": "₹4,000",
+        "vendor_name": "ABC Cloud Services Pvt Ltd",
+        "notice_deadline": null,
+        "days_remaining": null
+      },
+      {
+        "finding_id": "fnd_b414e11ed1795aed",
+        "type": "Escalation variance",
+        "risk_level": "Medium",
+        "verification_status": "Potential",
+        "amount_minor": 800000,
+        "amount_display": "₹8,000",
+        "vendor_name": "MaintenancePlus Facility Services Pvt Ltd",
+        "notice_deadline": null,
+        "days_remaining": null
+      },
+      {
+        "finding_id": "fnd_4a59f2d830f58ad3",
+        "type": "Renewal / notice deadline",
+        "risk_level": "Medium",
+        "verification_status": "Verified difference",
+        "amount_minor": null,
+        "amount_display": null,
+        "vendor_name": "MaintenancePlus Facility Services Pvt Ltd",
+        "notice_deadline": "2027-01-30",
+        "days_remaining": 44
+      },
+      {
+        "finding_id": "fnd_639bff79f700b11d",
+        "type": "Renewal / notice deadline",
+        "risk_level": "Medium",
+        "verification_status": "Verified difference",
+        "amount_minor": null,
+        "amount_display": null,
+        "vendor_name": "MarketingHub Technologies LLP",
+        "notice_deadline": "2027-01-01",
+        "days_remaining": 15
+      }
+    ],
+    "renewal_timeline": [
+      {
+        "finding_id": "fnd_639bff79f700b11d",
+        "contract_id": "ct_mkt_002",
+        "vendor_name": "MarketingHub Technologies LLP",
+        "notice_deadline": "2027-01-01",
+        "reminder_date": "2026-12-18",
+        "days_remaining": 15,
+        "risk_level": "Medium",
+        "notice_method": "written notice",
+        "commitment_value_minor": 5000000
+      },
+      {
+        "finding_id": "fnd_4a59f2d830f58ad3",
+        "contract_id": "ct_mnt_003",
+        "vendor_name": "MaintenancePlus Facility Services Pvt Ltd",
+        "notice_deadline": "2027-01-30",
+        "reminder_date": "2027-01-16",
+        "days_remaining": 44,
+        "risk_level": "Medium",
+        "notice_method": "written notice",
+        "commitment_value_minor": 10000000
+      }
+    ],
+    "discrepancies_by_vendor": [
+      {
+        "vendor_id": "v_abc",
+        "vendor_name": "ABC Cloud Services Pvt Ltd",
+        "total_minor": 1200000,
+        "findings": 3
+      },
+      {
+        "vendor_id": "v_officepro",
+        "vendor_name": "OfficePro Solutions Private Limited",
+        "total_minor": 944000,
+        "findings": 1
+      },
+      {
+        "vendor_id": "v_maintenanceplus",
+        "vendor_name": "MaintenancePlus Facility Services Pvt Ltd",
+        "total_minor": 800000,
+        "findings": 1
+      }
+    ],
+    "coverage": {
+      "documents_processed": 27,
+      "awaiting_review": 0,
+      "failed": 0,
+      "vendors_with_contracts_no_invoices": [
+        "v_securenet"
+      ],
+      "vendors_with_invoices_no_contracts": []
+    },
+    "recent_activity": []
+  }
+}

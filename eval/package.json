@@ -1,0 +1,16 @@
+{
+  "name": "@contractleak/eval",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "eval": "tsx run.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@contractleak/core": "*"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "Comment": "ContractLeak document processing workflow (FR-03): Validate -> Textract -> Bedrock extract -> Evidence verify -> Persist. Catch -> MarkFailed.",
+  "StartAt": "Validate",
+  "States": {
+    "Validate": {
+      "Type": "Task",
+      "Resource": "${ValidateLambdaArn}",
+      "Retry": [
+        {
+          "ErrorEquals": ["Lambda.ServiceException", "Lambda.AWSLambdaException", "Lambda.SdkClientException", "Lambda.TooManyRequestsException"],
+          "IntervalSeconds": 2,
+          "MaxAttempts": 3,
+          "BackoffRate": 2
+        }
+      ],
+      "Catch": [
+        { "ErrorEquals": ["States.ALL"], "ResultPath": "$.failure", "Next": "MarkFailed" }
+      ],
+      "Next": "Textract"
+    },
+    "Textract": {
+      "Type": "Task",
+      "Resource": "${TextractLambdaArn}",
+      "TimeoutSeconds": 320,
+      "Retry": [
+        {
+          "ErrorEquals": ["Lambda.ServiceException", "Lambda.AWSLambdaException", "Lambda.SdkClientException", "Lambda.TooManyRequestsException", "ProvisionedThroughputExceededException"],
+          "IntervalSeconds": 3,
+          "MaxAttempts": 3,
+          "BackoffRate": 2
+        }
+      ],
+      "Catch": [
+        { "ErrorEquals": ["States.ALL"], "ResultPath": "$.failure", "Next": "MarkFailed" }
+      ],
+      "Next": "Extract"
+    },
+    "Extract": {
+      "Type": "Task",
+      "Resource": "${ExtractLambdaArn}",
+      "TimeoutSeconds": 300,
+      "Retry": [
+        {
+          "ErrorEquals": ["Lambda.ServiceException", "Lambda.AWSLambdaException", "Lambda.SdkClientException", "ThrottlingException", "ModelTimeoutException"],
+          "IntervalSeconds": 5,
+          "MaxAttempts": 2,
+          "BackoffRate": 2
+        }
+      ],
+      "Catch": [
+        { "ErrorEquals": ["States.ALL"], "ResultPath": "$.failure", "Next": "MarkFailed" }
+      ],
+      "Next": "VerifyEvidence"
+    },
+    "VerifyEvidence": {
+      "Type": "Task",
+      "Resource": "${VerifyEvidenceLambdaArn}",
+      "Catch": [
+        { "ErrorEquals": ["States.ALL"], "ResultPath": "$.failure", "Next": "MarkFailed" }
+      ],
+      "Next": "Persist"
+    },
+    "Persist": {
+      "Type": "Task",
+      "Resource": "${PersistLambdaArn}",
+      "Catch": [
+        { "ErrorEquals": ["States.ALL"], "ResultPath": "$.failure", "Next": "MarkFailed" }
+      ],
+      "Next": "Done"
+    },
+    "MarkFailed": {
+      "Type": "Task",
+      "Resource": "${MarkFailedLambdaArn}",
+      "Next": "FailState"
+    },
+    "FailState": {
+      "Type": "Fail",
+      "Error": "DocumentProcessingFailed",
+      "Cause": "Processing failed; the document is marked Failed and can be retried from the same upload."
+    },
+    "Done": {
+      "Type": "Succeed"
+    }
+  }
+}

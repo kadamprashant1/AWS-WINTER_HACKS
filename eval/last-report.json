@@ -1,0 +1,394 @@
+{
+  "generated_at": "2026-12-17T12:08:34.029Z",
+  "dataset": {
+    "organization": "Acme Technologies Pvt Ltd",
+    "as_of": "2026-12-17",
+    "counts": 27,
+    "contracts": 8,
+    "invoices": 16,
+    "renewal_notices": 3
+  },
+  "reconciliation": {
+    "counts": {
+      "actionable": 7,
+      "not_comparable": 2,
+      "data_quality": 1,
+      "informational": 3,
+      "total": 13
+    },
+    "expected_counts": {
+      "actionable": 7,
+      "not_comparable": 2,
+      "data_quality": 1,
+      "informational": 3,
+      "total": 13
+    },
+    "recall": 1,
+    "precision": 1,
+    "matched": [
+      {
+        "key": "S1-2604",
+        "finding_id": "fnd_388db0415b0bcb62",
+        "type": "Billing discrepancy",
+        "amount_minor": 400000
+      },
+      {
+        "key": "S1-2605",
+        "finding_id": "fnd_339458ae4c322068",
+        "type": "Billing discrepancy",
+        "amount_minor": 400000
+      },
+      {
+        "key": "S1-2606",
+        "finding_id": "fnd_bd8de2fad60ae866",
+        "type": "Billing discrepancy",
+        "amount_minor": 400000
+      },
+      {
+        "key": "S2-deadline",
+        "finding_id": "fnd_639bff79f700b11d",
+        "type": "Renewal / notice deadline",
+        "amount_minor": null
+      },
+      {
+        "key": "S3-escalation",
+        "finding_id": "fnd_b414e11ed1795aed",
+        "type": "Escalation variance",
+        "amount_minor": 800000
+      },
+      {
+        "key": "S3-deadline",
+        "finding_id": "fnd_4a59f2d830f58ad3",
+        "type": "Renewal / notice deadline",
+        "amount_minor": null
+      },
+      {
+        "key": "S4-duplicate",
+        "finding_id": "fnd_b0fb17788e391717",
+        "type": "Potential duplicate invoice",
+        "amount_minor": 944000
+      }
+    ],
+    "missed_expected": [],
+    "unexpected_actionable": [],
+    "review_match": {
+      "matched": 2,
+      "missed": [],
+      "extra": 0
+    },
+    "data_quality_match": {
+      "matched": 1,
+      "missed": [],
+      "extra": 0
+    },
+    "insights_match": {
+      "matched": 3,
+      "missed": [],
+      "extra": 0
+    },
+    "impact": {
+      "currency": "INR",
+      "recoverable_minor": 2144000,
+      "avoidable_minor": 800000,
+      "commitment_at_risk_minor": 0,
+      "potential_savings_minor": 2944000,
+      "run_rate_annual_minor": 4800000,
+      "renewal_commitments_90d_minor": 15000000,
+      "buckets": {
+        "Recoverable": 2144000,
+        "Avoidable": 800000,
+        "Run-rate": 4800000,
+        "Commitment at risk": 0
+      },
+      "counts": {
+        "findings_counted": 5,
+        "excluded_not_comparable": 2,
+        "excluded_informational": 3
+      }
+    },
+    "impact_checks": [
+      {
+        "label": "recoverable",
+        "actual": 2144000,
+        "expected": 2144000,
+        "ok": true
+      },
+      {
+        "label": "avoidable",
+        "actual": 800000,
+        "expected": 800000,
+        "ok": true
+      },
+      {
+        "label": "potential_savings",
+        "actual": 2944000,
+        "expected": 2944000,
+        "ok": true
+      },
+      {
+        "label": "run_rate",
+        "actual": 4800000,
+        "expected": 4800000,
+        "ok": true
+      },
+      {
+        "label": "commitment_at_risk",
+        "actual": 0,
+        "expected": 0,
+        "ok": true
+      },
+      {
+        "label": "renewal_commitments_90d",
+        "actual": 15000000,
+        "expected": 15000000,
+        "ok": true
+      }
+    ],
+    "findings": [
+      {
+        "finding_id": "fnd_1b7f7701ca43852e",
+        "type": "Exit constraint",
+        "category": "Insight",
+        "risk_level": "Informational",
+        "verification_status": "Informational",
+        "amount_minor": null,
+        "impact_bucket": null,
+        "contract_id": "ct_sec_005",
+        "document_ids": [
+          "doc_ct_sec_005"
+        ]
+      },
+      {
+        "finding_id": "fnd_20afedd62bd048f7",
+        "type": "Escalation clause (forecast)",
+        "category": "Insight",
+        "risk_level": "Informational",
+        "verification_status": "Informational",
+        "amount_minor": null,
+        "impact_bucket": null,
+        "contract_id": "ct_mnt_003",
+        "document_ids": [
+          "doc_ct_mnt_003"
+        ]
+      },
+      {
+        "finding_id": "fnd_339458ae4c322068",
+        "type": "Billing discrepancy",
+        "category": "Billing",
+        "risk_level": "High",
+        "verification_status": "Verified difference",
+        "amount_minor": 400000,
+        "impact_bucket": "Recoverable",
+        "contract_id": "ct_abc_001",
+        "invoice_id": "inv_abc_2605",
+        "document_ids": [
+          "doc_ct_abc_001",
+          "doc_inv_abc_2605"
+        ]
+      },
+      {
+        "finding_id": "fnd_3874c66db0d32b10",
+        "type": "Not comparable item",
+        "category": "Billing",
+        "risk_level": "Needs review",
+        "verification_status": "Not comparable",
+        "amount_minor": null,
+        "impact_bucket": null,
+        "contract_id": "ct_mkt_002",
+        "invoice_id": "inv_mh_2001",
+        "document_ids": [
+          "doc_ct_mkt_002",
+          "doc_inv_mh_2001_usage"
+        ]
+      },
+      {
+        "finding_id": "fnd_388db0415b0bcb62",
+        "type": "Billing discrepancy",
+        "category": "Billing",
+        "risk_level": "High",
+        "verification_status": "Verified difference",
+        "amount_minor": 400000,
+        "impact_bucket": "Recoverable",
+        "contract_id": "ct_abc_001",
+        "invoice_id": "inv_abc_2604",
+        "document_ids": [
+          "doc_ct_abc_001",
+          "doc_inv_abc_2604"
+        ]
+      },
+      {
+        "finding_id": "fnd_4a59f2d830f58ad3",
+        "type": "Renewal / notice deadline",
+        "category": "Deadline",
+        "risk_level": "Medium",
+        "verification_status": "Verified difference",
+        "amount_minor": null,
+        "impact_bucket": null,
+        "contract_id": "ct_mnt_003",
+        "document_ids": [
+          "doc_ct_mnt_003"
+        ]
+      },
+      {
+        "finding_id": "fnd_639bff79f700b11d",
+        "type": "Renewal / notice deadline",
+        "category": "Deadline",
+        "risk_level": "Medium",
+        "verification_status": "Verified difference",
+        "amount_minor": null,
+        "impact_bucket": null,
+        "contract_id": "ct_mkt_002",
+        "document_ids": [
+          "doc_ct_mkt_002"
+        ]
+      },
+      {
+        "finding_id": "fnd_ae24f03b2fef5a5b",
+        "type": "Not comparable item",
+        "category": "Billing",
+        "risk_level": "Needs review",
+        "verification_status": "Not comparable",
+        "amount_minor": null,
+        "impact_bucket": null,
+        "contract_id": "ct_abc_001",
+        "invoice_id": "inv_abc_usd_2607",
+        "document_ids": [
+          "doc_ct_abc_001",
+          "doc_inv_abc_usd_2607"
+        ]
+      },
+      {
+        "finding_id": "fnd_b0fb17788e391717",
+        "type": "Potential duplicate invoice",
+        "category": "Billing",
+        "risk_level": "High",
+        "verification_status": "Potential",
+        "amount_minor": 944000,
+        "impact_bucket": "Recoverable",
+        "invoice_id": "inv_office_1001b",
+        "document_ids": [
+          "doc_inv_office_1001a",
+          "doc_inv_office_1001b"
+        ]
+      },
+      {
+        "finding_id": "fnd_b414e11ed1795aed",
+        "type": "Escalation variance",
+        "category": "Billing",
+        "risk_level": "Medium",
+        "verification_status": "Potential",
+        "amount_minor": 800000,
+        "impact_bucket": "Avoidable",
+        "contract_id": "ct_mnt_003",
+        "notice_id": "rn_mnt_001",
+        "document_ids": [
+          "doc_ct_mnt_003",
+          "doc_rn_mnt_001"
+        ]
+      },
+      {
+        "finding_id": "fnd_bd8de2fad60ae866",
+        "type": "Billing discrepancy",
+        "category": "Billing",
+        "risk_level": "High",
+        "verification_status": "Verified difference",
+        "amount_minor": 400000,
+        "impact_bucket": "Recoverable",
+        "contract_id": "ct_abc_001",
+        "invoice_id": "inv_abc_2606",
+        "document_ids": [
+          "doc_ct_abc_001",
+          "doc_inv_abc_2606"
+        ]
+      },
+      {
+        "finding_id": "fnd_e3819112dd3538ed",
+        "type": "Missing or conflicting terms",
+        "category": "Data quality",
+        "risk_level": "Low",
+        "verification_status": "Needs review",
+        "amount_minor": null,
+        "impact_bucket": null,
+        "contract_id": "ct_amb_006",
+        "document_ids": [
+          "doc_ct_amb_006"
+        ]
+      },
+      {
+        "finding_id": "fnd_f6e962440a86d5be",
+        "type": "Escalation clause (forecast)",
+        "category": "Insight",
+        "risk_level": "Informational",
+        "verification_status": "Informational",
+        "amount_minor": null,
+        "impact_bucket": null,
+        "contract_id": "ct_grn_008",
+        "document_ids": [
+          "doc_ct_grn_008"
+        ]
+      }
+    ]
+  },
+  "extraction": {
+    "evaluated": false,
+    "docs": 0,
+    "critical_accuracy": null,
+    "other_accuracy": null,
+    "invoice_key_accuracy": null,
+    "failures": [],
+    "note": "Skipped: no extraction runs under dataset/extraction_runs/ (run the real AWS pipeline first)."
+  },
+  "gates": [
+    {
+      "name": "unit tests 100%",
+      "ok": true,
+      "detail": "PASS"
+    },
+    {
+      "name": "recall on seeded issues 100%",
+      "ok": true,
+      "detail": "7/7"
+    },
+    {
+      "name": "precision of surfaced findings ≥ 90%",
+      "ok": true,
+      "detail": "100.0% (7/7)"
+    },
+    {
+      "name": "0 actionable findings on clean controls",
+      "ok": true,
+      "detail": "checked 13 clean-control documents"
+    },
+    {
+      "name": "evidence quotes verifiably in source text 100%",
+      "ok": true,
+      "detail": "100.0% (264/264)"
+    },
+    {
+      "name": "reconciliation idempotent",
+      "ok": true,
+      "detail": "identical findings on re-run"
+    },
+    {
+      "name": "all seeded issue types classified correctly (review/data-quality/insights)",
+      "ok": true,
+      "detail": "not-comparable 2/2, data-quality 1/1, insights 3/3"
+    },
+    {
+      "name": "impact buckets match golden expected values",
+      "ok": true,
+      "detail": "recoverable: ₹21,440 · avoidable: ₹8,000 · potential_savings: ₹29,440 · run_rate: ₹48,000 · commitment_at_risk: ₹0 · renewal_commitments_90d: ₹1,50,000"
+    },
+    {
+      "name": "prompt-injection document yields zero bogus findings",
+      "ok": true,
+      "detail": "doc_inv_gl_3002 → no findings"
+    },
+    {
+      "name": "AI extraction quality gates (if runs available)",
+      "ok": true,
+      "detail": "Skipped: no extraction runs under dataset/extraction_runs/ (run the real AWS pipeline first)."
+    }
+  ],
+  "passed": true
+}

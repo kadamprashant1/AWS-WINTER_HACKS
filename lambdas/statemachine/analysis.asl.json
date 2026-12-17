@@ -1,0 +1,20 @@
+{
+  "Comment": "ContractLeak analysis workflow: runs deterministic reconciliation + persists findings after confirmation/matching.",
+  "StartAt": "Analyze",
+  "States": {
+    "Analyze": {
+      "Type": "Task",
+      "Resource": "${AnalyzeLambdaArn}",
+      "TimeoutSeconds": 300,
+      "Retry": [
+        {
+          "ErrorEquals": ["Lambda.ServiceException", "Lambda.AWSLambdaException", "Lambda.SdkClientException", "Lambda.TooManyRequestsException"],
+          "IntervalSeconds": 2,
+          "MaxAttempts": 3,
+          "BackoffRate": 2
+        }
+      ],
+      "End": true
+    }
+  }
+}

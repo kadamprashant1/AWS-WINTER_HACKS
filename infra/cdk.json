@@ -1,0 +1,10 @@
+{
+  "app": "npx tsx bin/app.ts",
+  "context": {
+    "region": "ap-south-1",
+    "bedrockModelId": "anthropic.claude-3-5-sonnet-20241022-v2:0",
+    "demoAsOf": "2026-12-17",
+    "budgetLimitUsd": 50,
+    "allowedOrigins": ["http://localhost:5173"]
+  }
+}
