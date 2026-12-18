@@ -11,6 +11,7 @@ import {
   uploadDocument,
 } from './api';
 import { getToken, handleAuthCallback, liveConfigured, login, logout } from './auth';
+import Snowfall from './Snowfall';
 
 // ---------------------------------------------------------------------------
 // formatting + small shared pieces
@@ -233,11 +234,12 @@ export default function App() {
   const activeHero = hero[tab];
 
   return (
-    <div className="min-h-screen bg-canvassoft text-ink">
+    <div className="min-h-screen text-ink">
+      <Snowfall />
       <div className="relative overflow-hidden bg-white">
         <GradientMesh />
         <div className="relative mx-auto max-w-[1200px] px-4 pt-5 sm:px-6">
-          <header className="flex flex-wrap items-center gap-x-6 gap-y-3 rounded-[4px] border border-hairline bg-white px-5 py-4 shadow-[0_8px_24px_rgba(0,55,112,0.08),0_2px_6px_rgba(0,55,112,0.04)] sm:px-6">
+          <header className="glass-nav flex flex-wrap items-center gap-x-6 gap-y-3 rounded-[4px] px-5 py-4 sm:px-6">
             <button type="button" onClick={() => go('dashboard')} className="text-left">
               <span className="text-[20px] font-normal leading-none tracking-[-0.4px] text-ink">ContractLeak</span>
             </button>
@@ -300,7 +302,7 @@ export default function App() {
 
       <main className="relative mx-auto -mt-14 max-w-[1200px] px-4 pb-20 sm:px-6">
         {demoMode && dashboard && (
-          <div className="mb-6 rounded-[8px] border border-hairline bg-white px-5 py-3 shadow-[0_1px_3px_rgba(0,55,112,0.08)]">
+          <div className="glass-soft mb-6 rounded-[8px] px-5 py-3">
             <p className="t-caption text-ink2">Replay data from the synthetic Acme dataset. Uploads are off.</p>
           </div>
         )}
@@ -337,7 +339,7 @@ export default function App() {
         )}
       </main>
 
-      <footer className="border-t border-hairline bg-white">
+      <footer className="glass-footer border-t border-hairline">
         <div className="mx-auto flex max-w-[1200px] flex-wrap justify-between gap-x-6 gap-y-1 px-4 py-8 sm:px-6">
           <span className="t-caption text-inkmute">ContractLeak</span>
           <span className="t-caption text-inkmute">Figures in INR. Synthetic data only. Not legal advice.</span>
@@ -350,16 +352,17 @@ export default function App() {
 function LoginScreen() {
   return (
     <div className="relative min-h-screen overflow-hidden bg-white">
+      <Snowfall />
       <GradientMesh />
       <div className="relative mx-auto flex min-h-screen max-w-[1200px] flex-col px-4 py-5 sm:px-6">
-        <div className="flex items-center justify-between rounded-[4px] border border-hairline bg-white px-5 py-4 shadow-[0_8px_24px_rgba(0,55,112,0.08),0_2px_6px_rgba(0,55,112,0.04)] sm:px-6">
+        <div className="glass-nav flex items-center justify-between rounded-[4px] px-5 py-4 sm:px-6">
           <div className="flex items-baseline gap-2">
             <span className="text-[20px] font-normal leading-none tracking-[-0.4px]">ContractLeak</span>
           </div>
         </div>
 
         <div className="flex flex-1 items-center justify-center py-16">
-          <div className="w-full max-w-[520px] rounded-[16px] border border-hairline bg-white p-8 shadow-[0_8px_24px_rgba(0,55,112,0.08),0_2px_6px_rgba(0,55,112,0.04)] sm:p-10">
+          <div className="glass-panel w-full max-w-[520px] rounded-[16px] p-8 sm:p-10">
             <h1 className="t-display-lg">Read the contract before you pay the invoice.</h1>
             <p className="t-body-lg mt-3 text-ink2">
               Sign in to upload contracts and invoices and review discrepancies with their source quotes.
@@ -1029,7 +1032,7 @@ function FindingDetailView({
         <div className="space-y-6 lg:col-span-7">
           <section className="card-feature">
             <CardHead title="How this number was calculated" right={`Rule ${finding.rule_version}`} />
-            <div className="rounded-[8px] border border-hairline bg-canvassoft px-4 py-3 t-tabular text-ink2">
+            <div className="glass-inset rounded-[8px] px-4 py-3 t-tabular text-ink2">
               {calc.formula}
             </div>
             <div className="mt-4 overflow-x-auto">
@@ -1127,7 +1130,7 @@ function FindingDetailView({
             ) : (
               <div className="space-y-4">
                 {evidenceGroups.map((group) => (
-                  <figure key={group.documentId} className="rounded-[8px] border border-hairline bg-canvassoft">
+                  <figure key={group.documentId} className="glass-inset rounded-[8px]">
                     <div className="flex flex-wrap items-baseline justify-between gap-x-3 border-b border-hairline px-4 py-2.5">
                       <span className="t-tabular break-all font-normal text-ink">{group.filename}</span>
                       <span className="t-microcap text-inkmute">
