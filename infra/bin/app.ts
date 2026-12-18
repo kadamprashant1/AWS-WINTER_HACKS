@@ -11,7 +11,9 @@ const stack = new ContractLeakStack(app, 'ContractLeakStack', {
   bedrockModelId: app.node.tryGetContext('bedrockModelId') as string | undefined,
   budgetEmail: app.node.tryGetContext('budgetEmail') as string | undefined,
   budgetLimitUsd: app.node.tryGetContext('budgetLimitUsd') as number | undefined,
-  allowedOrigins: app.node.tryGetContext('allowedOrigins') as string[] | undefined,
+  allowedOrigins: app.node.tryGetContext('allowedOrigins')
+  ? JSON.parse(app.node.tryGetContext('allowedOrigins') as string)
+  : undefined,
   appBaseUrl: app.node.tryGetContext('appBaseUrl') as string | undefined,
   demoAsOf: app.node.tryGetContext('demoAsOf') as string | undefined,
   cognitoDomainPrefix: app.node.tryGetContext('cognitoDomainPrefix') as string | undefined,
